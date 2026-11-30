@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T08:45:43.638132+00:00",
+  "generated_at": "2026-11-30T09:51:28.980513+00:00",
   "period": {
-    "start": "2025-11-29",
-    "end": "2026-11-29"
+    "start": "2025-11-30",
+    "end": "2026-11-30"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -1034,13 +1034,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-27",
-        "value": 104.010002
+        "date": "2026-11-30",
+        "value": 104.216003
       },
       "returns": {
-        "1D": 0.327968,
-        "1W": 0.192664,
-        "1M": 1.651683
+        "1D": 0.198059,
+        "1W": -0.09969,
+        "1M": 2.2929
       },
       "history": [
         {
@@ -2042,6 +2042,10 @@
         {
           "date": "2026-11-27",
           "value": 104.010002
+        },
+        {
+          "date": "2026-11-30",
+          "value": 104.216003
         }
       ]
     },
@@ -4139,13 +4143,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-27",
-        "value": 83.080002
+        "date": "2026-11-30",
+        "value": 84.410004
       },
       "returns": {
-        "1D": -0.717015,
-        "1W": -1.071685,
-        "1M": -16.836836
+        "1D": 1.600869,
+        "1W": 5.288769,
+        "1M": -18.930079
       },
       "history": [
         {
@@ -5147,6 +5151,10 @@
         {
           "date": "2026-11-27",
           "value": 83.080002
+        },
+        {
+          "date": "2026-11-30",
+          "value": 84.410004
         }
       ]
     },
@@ -5162,13 +5170,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-27",
-        "value": 5.517
+        "date": "2026-11-30",
+        "value": 5.5875
       },
       "returns": {
-        "1D": 3.459916,
-        "1W": 0.730327,
-        "1M": -16.686802
+        "1D": 1.277868,
+        "1W": -0.701973,
+        "1M": -13.486104
       },
       "history": [
         {
@@ -6170,6 +6178,10 @@
         {
           "date": "2026-11-27",
           "value": 5.517
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5.5875
         }
       ]
     },
@@ -6185,13 +6197,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-27",
-        "value": 3639.600098
+        "date": "2026-11-30",
+        "value": 3682.899902
       },
       "returns": {
-        "1D": 2.935688,
-        "1W": 3.533032,
-        "1M": -10.675894
+        "1D": 1.189686,
+        "1W": 0.862683,
+        "1M": -5.540024
       },
       "history": [
         {
@@ -7193,6 +7205,10 @@
         {
           "date": "2026-11-27",
           "value": 3639.600098
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3682.899902
         }
       ]
     },
@@ -7208,13 +7224,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-27",
-        "value": 23.809999
+        "date": "2026-11-30",
+        "value": 23.530001
       },
       "returns": {
-        "1D": -11.156717,
-        "1W": -33.658402,
-        "1M": 35.901821
+        "1D": -1.175968,
+        "1W": -11.607813,
+        "1M": 21.163754
       },
       "history": [
         {
@@ -8228,6 +8244,10 @@
         {
           "date": "2026-11-27",
           "value": 23.809999
+        },
+        {
+          "date": "2026-11-30",
+          "value": 23.530001
         }
       ]
     },
@@ -11304,19 +11324,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-29",
-        "value": 58727.460938
+        "date": "2026-11-30",
+        "value": 59216.308594
       },
       "returns": {
-        "1D": -1.001259,
-        "1W": -3.980335,
-        "1M": -24.490674
+        "1D": -1.239463,
+        "1W": -3.258689,
+        "1M": -23.293159
       },
       "history": [
-        {
-          "date": "2025-11-29",
-          "value": 90851.757812
-        },
         {
           "date": "2025-11-30",
           "value": 90394.3125
@@ -12775,7 +12791,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 58727.460938
+          "value": 59959.484375
+        },
+        {
+          "date": "2026-11-30",
+          "value": 59216.308594
         }
       ]
     },
@@ -12791,19 +12811,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-29",
-        "value": 1.545071
+        "date": "2026-11-30",
+        "value": 1.539124
       },
       "returns": {
-        "1D": -5.661975,
-        "1W": -1.458601,
-        "1M": -31.337044
+        "1D": -3.486739,
+        "1W": -2.451694,
+        "1M": -28.005954
       },
       "history": [
-        {
-          "date": "2025-11-30",
-          "value": 1.489656
-        },
         {
           "date": "2025-12-01",
           "value": 1.45578
@@ -14258,7 +14274,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 1.545071
+          "value": 1.594728
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1.539124
         }
       ],
       "forum": {
@@ -14267,13 +14287,31 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 2539,
+            "title": "[RFC] punkquidity Grant Request: Monthly Morpho Vault Withdrawal Report",
+            "url": "https://forum.morpho.org/t/rfc-punkquidity-grant-request-monthly-morpho-vault-withdrawal-report/2539",
+            "created_at": "2026-11-30T06:52:24.074Z",
+            "last_activity_at": "2026-11-30T06:52:24.152Z",
+            "replies": 0,
+            "views": 9
+          },
+          {
+            "id": 2537,
+            "title": "Grant Proposal: Floor, automatic cap cuts for Morpho vaults when a collateral's bridge setup breaks",
+            "url": "https://forum.morpho.org/t/grant-proposal-floor-automatic-cap-cuts-for-morpho-vaults-when-a-collaterals-bridge-setup-breaks/2537",
+            "created_at": "2026-11-30T06:50:50.162Z",
+            "last_activity_at": "2026-11-30T06:50:50.253Z",
+            "replies": 0,
+            "views": 11
+          },
+          {
             "id": 2534,
             "title": "[RFC] Underkeel Grant Request: Open Exit Cost Monitor for Morpho Markets on Base",
             "url": "https://forum.morpho.org/t/rfc-underkeel-grant-request-open-exit-cost-monitor-for-morpho-markets-on-base/2534",
             "created_at": "2026-11-29T07:00:41.598Z",
-            "last_activity_at": "2026-11-29T07:00:41.691Z",
-            "replies": 0,
-            "views": 5
+            "last_activity_at": "2026-11-30T06:48:52.793Z",
+            "replies": 1,
+            "views": 15
           },
           {
             "id": 2527,
@@ -14282,7 +14320,7 @@
             "created_at": "2026-11-27T13:35:42.691Z",
             "last_activity_at": "2026-11-27T13:35:42.779Z",
             "replies": 0,
-            "views": 15
+            "views": 20
           },
           {
             "id": 2519,
@@ -14291,7 +14329,7 @@
             "created_at": "2026-11-24T15:11:16.720Z",
             "last_activity_at": "2026-11-24T15:11:16.811Z",
             "replies": 0,
-            "views": 20
+            "views": 22
           }
         ],
         "recently_refreshed_topics": [
@@ -14300,9 +14338,9 @@
             "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
             "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
             "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-11-29T07:01:38.463Z",
-            "replies": 36,
-            "views": 1820
+            "last_activity_at": "2026-11-30T06:48:39.843Z",
+            "replies": 37,
+            "views": 1833
           },
           {
             "id": 2472,
@@ -14311,7 +14349,7 @@
             "created_at": "2026-11-11T19:42:32.076Z",
             "last_activity_at": "2026-11-23T20:04:15.611Z",
             "replies": 2,
-            "views": 193
+            "views": 199
           }
         ]
       },
@@ -14330,19 +14368,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-29",
-        "value": 0.660828
+        "date": "2026-11-30",
+        "value": 1.335209
       },
       "returns": {
-        "1D": -10.354511,
-        "1W": -15.643035,
-        "1M": -46.128694
+        "1D": 96.500773,
+        "1W": 71.079309,
+        "1M": 18.038916
       },
       "history": [
-        {
-          "date": "2025-11-30",
-          "value": 4.072712
-        },
         {
           "date": "2025-12-01",
           "value": 4.471025
@@ -15797,7 +15831,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 0.660828
+          "value": 0.679493
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1.335209
         }
       ],
       "forum": {
@@ -15822,19 +15860,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-29",
-        "value": 4.628037
+        "date": "2026-11-30",
+        "value": 4.622315
       },
       "returns": {
-        "1D": -4.040589,
-        "1W": -2.312689,
-        "1M": -36.067
+        "1D": -1.280152,
+        "1W": -1.254866,
+        "1M": -28.445874
       },
       "history": [
-        {
-          "date": "2025-11-30",
-          "value": 6.062121
-        },
         {
           "date": "2025-12-01",
           "value": 6.054844
@@ -17289,7 +17323,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 4.628037
+          "value": 4.682255
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.622315
         }
       ],
       "forum": {
@@ -17305,7 +17343,7 @@
             "created_at": "2026-11-06T21:16:31.287Z",
             "last_activity_at": "2026-11-28T02:33:51.475Z",
             "replies": 9,
-            "views": 434
+            "views": 448
           },
           {
             "id": 26351,
@@ -17314,7 +17352,7 @@
             "created_at": "2026-11-18T10:25:17.178Z",
             "last_activity_at": "2026-11-26T22:18:06.646Z",
             "replies": 3,
-            "views": 86
+            "views": 88
           },
           {
             "id": 26307,
@@ -17323,7 +17361,7 @@
             "created_at": "2026-10-21T13:11:15.947Z",
             "last_activity_at": "2026-11-24T17:02:15.550Z",
             "replies": 6,
-            "views": 332
+            "views": 336
           }
         ]
       },
@@ -17342,19 +17380,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-11-29",
-        "value": 0.232394
+        "date": "2026-11-30",
+        "value": 0.233249
       },
       "returns": {
-        "1D": -2.05174,
-        "1W": -0.401149,
-        "1M": -38.90767
+        "1D": -2.287304,
+        "1W": -1.844449,
+        "1M": -28.945557
       },
       "history": [
-        {
-          "date": "2025-11-30",
-          "value": 0.650365
-        },
         {
           "date": "2025-12-01",
           "value": 0.643568
@@ -18809,7 +18843,11 @@
         },
         {
           "date": "2026-11-29",
-          "value": 0.232394
+          "value": 0.238709
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.233249
         }
       ],
       "forum": {
@@ -18824,54 +18862,54 @@
             "created_at": "2026-11-26T11:20:50.912Z",
             "last_activity_at": "2026-11-26T11:59:09.236Z",
             "replies": 2,
-            "views": 36
+            "views": 39
           },
           {
             "id": 12227,
             "title": "LEGO Grant Proposal: eth-hw-signer",
             "url": "https://research.lido.fi/t/lego-grant-proposal-eth-hw-signer/12227",
             "created_at": "2026-11-24T17:24:11.117Z",
-            "last_activity_at": "2026-11-28T09:32:09.090Z",
-            "replies": 6,
-            "views": 130
+            "last_activity_at": "2026-11-30T09:39:49.848Z",
+            "replies": 10,
+            "views": 147
           },
           {
             "id": 12224,
             "title": "[Proposal] A new purpose, vision, and mission for the Lido DAO",
             "url": "https://research.lido.fi/t/proposal-a-new-purpose-vision-and-mission-for-the-lido-dao/12224",
             "created_at": "2026-11-24T13:10:46.820Z",
-            "last_activity_at": "2026-11-28T08:33:09.555Z",
-            "replies": 15,
-            "views": 399
+            "last_activity_at": "2026-11-29T15:31:03.868Z",
+            "replies": 16,
+            "views": 436
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 11479,
-            "title": "Expectations for DIP 2.0: accountability, outreach, and measurable outcomes",
-            "url": "https://research.lido.fi/t/expectations-for-dip-2-0-accountability-outreach-and-measurable-outcomes/11479",
-            "created_at": "2026-04-22T16:37:13.855Z",
-            "last_activity_at": "2026-11-28T07:03:42.361Z",
-            "replies": 8,
-            "views": 379
+            "id": 12209,
+            "title": "RFP: open Ethereum validator signers for on-prem and isolated hardware",
+            "url": "https://research.lido.fi/t/rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware/12209",
+            "created_at": "2026-11-18T19:34:20.599Z",
+            "last_activity_at": "2026-11-30T09:13:39.215Z",
+            "replies": 9,
+            "views": 352
           },
           {
-            "id": 11987,
-            "title": "Unveiling Lido Lend: Security-First Lending",
-            "url": "https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987",
-            "created_at": "2026-10-07T15:02:17.910Z",
-            "last_activity_at": "2026-11-27T14:23:29.496Z",
-            "replies": 47,
-            "views": 3816
+            "id": 12010,
+            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
+            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
+            "created_at": "2026-10-09T11:45:22.868Z",
+            "last_activity_at": "2026-11-30T08:01:47.468Z",
+            "replies": 4,
+            "views": 221
           },
           {
-            "id": 10929,
-            "title": "Future of the Curated Module | CMv2 Landscape",
-            "url": "https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929",
-            "created_at": "2025-11-26T16:00:32.543Z",
-            "last_activity_at": "2026-11-27T14:08:01.853Z",
-            "replies": 50,
-            "views": 4081
+            "id": 12213,
+            "title": "Tokenholder Update Call 🗓️ December 3rd",
+            "url": "https://research.lido.fi/t/tokenholder-update-call-december-3rd/12213",
+            "created_at": "2026-11-20T15:58:10.744Z",
+            "last_activity_at": "2026-11-30T08:01:17.430Z",
+            "replies": 2,
+            "views": 73
           }
         ]
       },
