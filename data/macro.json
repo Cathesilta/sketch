@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T09:02:11.226023+00:00",
+  "generated_at": "2026-12-06T08:51:41.681344+00:00",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-05"
+    "start": "2025-12-06",
+    "end": "2026-12-06"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -28,10 +28,6 @@
         "1M": 2.626263
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 4.14
-        },
         {
           "date": "2025-12-08",
           "value": 4.17
@@ -1047,10 +1043,6 @@
         "1M": 3.339572
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 98.989998
-        },
         {
           "date": "2025-12-08",
           "value": 99.089996
@@ -2075,10 +2067,6 @@
       },
       "history": [
         {
-          "date": "2025-12-05",
-          "value": 3.56
-        },
-        {
           "date": "2025-12-08",
           "value": 3.57
         },
@@ -3093,10 +3081,6 @@
         "1M": 2.352941
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 2.85
-        },
         {
           "date": "2025-12-08",
           "value": 2.89
@@ -4161,10 +4145,6 @@
       },
       "history": [
         {
-          "date": "2025-12-05",
-          "value": 60.080002
-        },
-        {
           "date": "2025-12-08",
           "value": 58.880001
         },
@@ -5179,18 +5159,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-04",
-        "value": 5.578
+        "value": 5.6555
       },
       "returns": {
-        "1D": -0.711997,
-        "1W": 1.105673,
-        "1M": -12.884585
+        "1D": 0.667497,
+        "1W": 2.510422,
+        "1M": -11.674215
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 5.382
-        },
         {
           "date": "2025-12-08",
           "value": 5.3645
@@ -6189,7 +6165,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 5.578
+          "value": 5.6555
         }
       ]
     },
@@ -6214,10 +6190,6 @@
         "1M": -7.112692
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 4243.0
-        },
         {
           "date": "2025-12-08",
           "value": 4217.700195
@@ -7241,10 +7213,6 @@
         "1M": 30.463568
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 15.41
-        },
         {
           "date": "2025-12-08",
           "value": 16.66
@@ -8281,10 +8249,6 @@
       },
       "history": [
         {
-          "date": "2025-12-05",
-          "value": 4.79
-        },
-        {
           "date": "2025-12-08",
           "value": 4.81
         },
@@ -9299,10 +9263,6 @@
         "1M": -5.092595
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 6870.399902
-        },
         {
           "date": "2025-12-08",
           "value": 6846.509766
@@ -10327,10 +10287,6 @@
       },
       "history": [
         {
-          "date": "2025-12-05",
-          "value": 23578.130859
-        },
-        {
           "date": "2025-12-08",
           "value": 23545.900391
         },
@@ -11344,19 +11300,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-05",
-        "value": 45038.710938
+        "date": "2026-12-06",
+        "value": 44012.660156
       },
       "returns": {
-        "1D": -0.704564,
-        "1W": -24.076818,
-        "1M": -40.693375
+        "1D": 2.311396,
+        "1W": -26.596,
+        "1M": -41.895123
       },
       "history": [
-        {
-          "date": "2025-12-05",
-          "value": 89387.757812
-        },
         {
           "date": "2025-12-06",
           "value": 89272.375
@@ -12815,7 +12767,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 45038.710938
+          "value": 43018.335938
+        },
+        {
+          "date": "2026-12-06",
+          "value": 44012.660156
         }
       ]
     },
@@ -12831,19 +12787,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-05",
-        "value": 1.3613
+        "date": "2026-12-06",
+        "value": 1.244278
       },
       "returns": {
-        "1D": -15.762546,
-        "1W": -16.882555,
-        "1M": -39.443277
+        "1D": -15.193933,
+        "1W": -21.975534,
+        "1M": -40.088787
       },
       "history": [
-        {
-          "date": "2025-12-06",
-          "value": 1.291453
-        },
         {
           "date": "2025-12-07",
           "value": 1.243915
@@ -14298,7 +14250,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 1.3613
+          "value": 1.467204
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1.244278
         }
       ],
       "forum": {
@@ -14307,13 +14263,22 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 2551,
+            "title": "MIP XXX - Enable a liquidation cursor of 0 on Morpho Midnight",
+            "url": "https://forum.morpho.org/t/mip-xxx-enable-a-liquidation-cursor-of-0-on-morpho-midnight/2551",
+            "created_at": "2026-12-05T12:14:43.492Z",
+            "last_activity_at": "2026-12-05T12:14:43.564Z",
+            "replies": 0,
+            "views": 152
+          },
+          {
             "id": 2539,
             "title": "[RFC] punkquidity Grant Request: Monthly Morpho Vault Withdrawal Report",
             "url": "https://forum.morpho.org/t/rfc-punkquidity-grant-request-monthly-morpho-vault-withdrawal-report/2539",
             "created_at": "2026-11-30T06:52:24.074Z",
             "last_activity_at": "2026-11-30T06:52:24.152Z",
             "replies": 0,
-            "views": 56
+            "views": 57
           },
           {
             "id": 2537,
@@ -14322,16 +14287,7 @@
             "created_at": "2026-11-30T06:50:50.162Z",
             "last_activity_at": "2026-11-30T06:50:50.253Z",
             "replies": 0,
-            "views": 33
-          },
-          {
-            "id": 2534,
-            "title": "[RFC] Underkeel Grant Request: Open Exit Cost Monitor for Morpho Markets on Base",
-            "url": "https://forum.morpho.org/t/rfc-underkeel-grant-request-open-exit-cost-monitor-for-morpho-markets-on-base/2534",
-            "created_at": "2026-11-29T07:00:41.598Z",
-            "last_activity_at": "2026-12-04T08:46:57.753Z",
-            "replies": 4,
-            "views": 50
+            "views": 35
           }
         ],
         "recently_refreshed_topics": [
@@ -14340,9 +14296,18 @@
             "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
             "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
             "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-12-04T08:46:10.221Z",
-            "replies": 40,
-            "views": 1878
+            "last_activity_at": "2026-12-05T13:15:08.429Z",
+            "replies": 43,
+            "views": 1896
+          },
+          {
+            "id": 2534,
+            "title": "[RFC] Underkeel Grant Request: Open Exit Cost Monitor for Morpho Markets on Base",
+            "url": "https://forum.morpho.org/t/rfc-underkeel-grant-request-open-exit-cost-monitor-for-morpho-markets-on-base/2534",
+            "created_at": "2026-11-29T07:00:41.598Z",
+            "last_activity_at": "2026-12-05T09:32:13.646Z",
+            "replies": 5,
+            "views": 58
           },
           {
             "id": 2472,
@@ -14351,7 +14316,7 @@
             "created_at": "2026-11-11T19:42:32.076Z",
             "last_activity_at": "2026-12-02T14:46:08.972Z",
             "replies": 3,
-            "views": 231
+            "views": 232
           }
         ]
       },
@@ -14370,19 +14335,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-05",
-        "value": 0.791792
+        "date": "2026-12-06",
+        "value": 0.787797
       },
       "returns": {
-        "1D": -2.512442,
-        "1W": 7.411583,
-        "1M": -26.066873
+        "1D": 17.764968,
+        "1W": 15.938943,
+        "1M": -20.172565
       },
       "history": [
-        {
-          "date": "2025-12-06",
-          "value": 3.814181
-        },
         {
           "date": "2025-12-07",
           "value": 3.893446
@@ -15837,7 +15798,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 0.791792
+          "value": 0.668957
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0.787797
         }
       ],
       "forum": {
@@ -15853,7 +15818,7 @@
             "created_at": "2026-09-08T14:26:06.707Z",
             "last_activity_at": "2026-12-04T23:13:13.058Z",
             "replies": 1,
-            "views": 160
+            "views": 164
           },
           {
             "id": 1862,
@@ -15861,8 +15826,8 @@
             "url": "https://forum.euler.finance/t/kusd-usdc-isolated-market-on-euler-base-deployed-ungoverned-and-an-underwriting-packet-for-curators/1862",
             "created_at": "2026-08-09T02:34:47.649Z",
             "last_activity_at": "2026-12-04T22:19:10.237Z",
-            "replies": 3,
-            "views": 98
+            "replies": 2,
+            "views": 99
           },
           {
             "id": 1834,
@@ -15890,19 +15855,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-05",
-        "value": 3.82923
+        "date": "2026-12-06",
+        "value": 3.867114
       },
       "returns": {
-        "1D": -15.613887,
-        "1W": -20.603345,
-        "1M": -49.754383
+        "1D": 3.811769,
+        "1W": -17.409154,
+        "1M": -43.225907
       },
       "history": [
-        {
-          "date": "2025-12-06",
-          "value": 5.48559
-        },
         {
           "date": "2025-12-07",
           "value": 5.56304
@@ -17357,7 +17318,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 3.82923
+          "value": 3.725121
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.867114
         }
       ],
       "forum": {
@@ -17372,7 +17337,7 @@
             "created_at": "2026-12-03T11:58:28.848Z",
             "last_activity_at": "2026-12-04T05:01:02.625Z",
             "replies": 1,
-            "views": 30
+            "views": 34
           }
         ],
         "recently_refreshed_topics": [
@@ -17383,7 +17348,7 @@
             "created_at": "2026-06-14T03:00:12.974Z",
             "last_activity_at": "2026-12-04T23:51:34.198Z",
             "replies": 2,
-            "views": 234
+            "views": 236
           },
           {
             "id": 26137,
@@ -17392,7 +17357,7 @@
             "created_at": "2026-06-26T13:05:03.063Z",
             "last_activity_at": "2026-12-04T19:06:27.355Z",
             "replies": 20,
-            "views": 786
+            "views": 794
           },
           {
             "id": 26297,
@@ -17420,19 +17385,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-05",
-        "value": 0.186119
+        "date": "2026-12-06",
+        "value": 0.190487
       },
       "returns": {
-        "1D": -17.31205,
-        "1W": -21.555496,
-        "1M": -45.481681
+        "1D": 4.633292,
+        "1W": -20.201165,
+        "1M": -40.552695
       },
       "history": [
-        {
-          "date": "2025-12-06",
-          "value": 0.571623
-        },
         {
           "date": "2025-12-07",
           "value": 0.576395
@@ -18887,7 +18848,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 0.186119
+          "value": 0.182052
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0.190487
         }
       ],
       "forum": {
@@ -18896,13 +18861,22 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 12265,
+            "title": "LEGO Grant Proposal: Lodestar Remote-Signer",
+            "url": "https://research.lido.fi/t/lego-grant-proposal-lodestar-remote-signer/12265",
+            "created_at": "2026-12-06T05:11:25.351Z",
+            "last_activity_at": "2026-12-06T05:11:25.466Z",
+            "replies": 0,
+            "views": 17
+          },
+          {
             "id": 12262,
             "title": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
             "url": "https://research.lido.fi/t/align-lido-alliance-borg-bylaws-with-other-lido-foundations/12262",
             "created_at": "2026-12-04T18:59:32.589Z",
             "last_activity_at": "2026-12-04T18:59:32.691Z",
             "replies": 0,
-            "views": 42
+            "views": 55
           },
           {
             "id": 12261,
@@ -18911,7 +18885,7 @@
             "created_at": "2026-12-04T17:29:57.017Z",
             "last_activity_at": "2026-12-04T17:29:57.138Z",
             "replies": 0,
-            "views": 29
+            "views": 34
           },
           {
             "id": 12260,
@@ -18920,54 +18894,45 @@
             "created_at": "2026-12-04T15:47:06.286Z",
             "last_activity_at": "2026-12-04T15:47:06.368Z",
             "replies": 0,
-            "views": 109
+            "views": 114
           },
           {
             "id": 12259,
             "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
             "url": "https://research.lido.fi/t/lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-ledger-secure-element/12259",
             "created_at": "2026-12-03T20:54:40.910Z",
-            "last_activity_at": "2026-12-04T18:15:50.908Z",
-            "replies": 4,
-            "views": 62
-          },
-          {
-            "id": 12257,
-            "title": "Decouple Optimism stETH rate updates from Accounting Oracle report execution",
-            "url": "https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257",
-            "created_at": "2026-12-03T15:44:34.487Z",
-            "last_activity_at": "2026-12-04T14:34:10.006Z",
-            "replies": 1,
-            "views": 50
+            "last_activity_at": "2026-12-05T19:55:37.123Z",
+            "replies": 6,
+            "views": 77
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 11358,
-            "title": "Utilizing Market Opportunities: stETH / LDO trade",
-            "url": "https://research.lido.fi/t/utilizing-market-opportunities-steth-ldo-trade/11358",
-            "created_at": "2026-03-27T14:41:43.902Z",
-            "last_activity_at": "2026-12-04T22:57:14.604Z",
-            "replies": 101,
-            "views": 8053
+            "id": 12209,
+            "title": "RFP: open Ethereum validator signers for on-prem and isolated hardware",
+            "url": "https://research.lido.fi/t/rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware/12209",
+            "created_at": "2026-11-18T19:34:20.599Z",
+            "last_activity_at": "2026-12-06T05:25:35.688Z",
+            "replies": 13,
+            "views": 491
           },
           {
-            "id": 12227,
-            "title": "LEGO Grant Proposal: eth-hw-signer",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-eth-hw-signer/12227",
-            "created_at": "2026-11-24T17:24:11.117Z",
-            "last_activity_at": "2026-12-04T22:34:39.472Z",
-            "replies": 14,
-            "views": 202
+            "id": 12250,
+            "title": "Lido Automation Owner Multisig: Scope and Signers",
+            "url": "https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250",
+            "created_at": "2026-12-01T12:41:45.050Z",
+            "last_activity_at": "2026-12-05T18:18:50.779Z",
+            "replies": 6,
+            "views": 86
           },
           {
-            "id": 12238,
-            "title": "Active Treasury Management Mandate",
-            "url": "https://research.lido.fi/t/active-treasury-management-mandate/12238",
-            "created_at": "2026-11-30T18:39:55.164Z",
-            "last_activity_at": "2026-12-04T14:46:53.153Z",
-            "replies": 2,
-            "views": 145
+            "id": 12010,
+            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
+            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
+            "created_at": "2026-10-09T11:45:22.868Z",
+            "last_activity_at": "2026-12-05T16:08:24.750Z",
+            "replies": 5,
+            "views": 265
           }
         ]
       },
