@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T08:51:41.681344+00:00",
+  "generated_at": "2026-12-07T09:49:40.268410+00:00",
   "period": {
-    "start": "2025-12-06",
-    "end": "2026-12-06"
+    "start": "2025-12-07",
+    "end": "2026-12-07"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -1034,13 +1034,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 104.900002
+        "date": "2026-12-07",
+        "value": 104.746002
       },
       "returns": {
-        "1D": -0.133282,
-        "1W": 0.855687,
-        "1M": 3.339572
+        "1D": -0.146806,
+        "1W": 0.341032,
+        "1M": 2.391006
       },
       "history": [
         {
@@ -2042,6 +2042,10 @@
         {
           "date": "2026-12-04",
           "value": 104.900002
+        },
+        {
+          "date": "2026-12-07",
+          "value": 104.746002
         }
       ]
     },
@@ -4135,13 +4139,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 83.150002
+        "date": "2026-12-07",
+        "value": 83.57
       },
       "returns": {
-        "1D": -1.434328,
-        "1W": 0.084256,
-        "1M": -5.640037
+        "1D": 0.505109,
+        "1W": 1.4199,
+        "1M": -7.992956
       },
       "history": [
         {
@@ -5143,6 +5147,10 @@
         {
           "date": "2026-12-04",
           "value": 83.150002
+        },
+        {
+          "date": "2026-12-07",
+          "value": 83.57
         }
       ]
     },
@@ -5158,13 +5166,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 5.6555
+        "date": "2026-12-07",
+        "value": 5.624
       },
       "returns": {
-        "1D": 0.667497,
-        "1W": 2.510422,
-        "1M": -11.674215
+        "1D": 0.824668,
+        "1W": 2.965947,
+        "1M": -9.552911
       },
       "history": [
         {
@@ -6165,7 +6173,11 @@
         },
         {
           "date": "2026-12-04",
-          "value": 5.6555
+          "value": 5.578
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.624
         }
       ]
     },
@@ -6181,13 +6193,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 3783.300049
+        "date": "2026-12-07",
+        "value": 3808.5
       },
       "returns": {
-        "1D": 0.328838,
-        "1W": 3.948235,
-        "1M": -7.112692
+        "1D": 0.666084,
+        "1W": 3.892737,
+        "1M": -6.537581
       },
       "history": [
         {
@@ -7189,6 +7201,10 @@
         {
           "date": "2026-12-04",
           "value": 3783.300049
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3808.5
         }
       ]
     },
@@ -7204,13 +7220,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 21.67
+        "date": "2026-12-07",
+        "value": 21.4
       },
       "returns": {
-        "1D": 17.388955,
-        "1W": -8.987816,
-        "1M": 30.463568
+        "1D": -1.245962,
+        "1W": -2.550087,
+        "1M": -16.536658
       },
       "history": [
         {
@@ -8224,6 +8240,10 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 21.4
         }
       ]
     },
@@ -11300,19 +11320,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-06",
-        "value": 44012.660156
+        "date": "2026-12-07",
+        "value": 48170.53125
       },
       "returns": {
-        "1D": 2.311396,
-        "1W": -26.596,
-        "1M": -41.895123
+        "1D": 3.795781,
+        "1W": -19.089616,
+        "1M": -36.406506
       },
       "history": [
-        {
-          "date": "2025-12-06",
-          "value": 89272.375
-        },
         {
           "date": "2025-12-07",
           "value": 90405.640625
@@ -12771,7 +12787,11 @@
         },
         {
           "date": "2026-12-06",
-          "value": 44012.660156
+          "value": 46408.949219
+        },
+        {
+          "date": "2026-12-07",
+          "value": 48170.53125
         }
       ]
     },
@@ -12787,19 +12807,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-06",
-        "value": 1.244278
+        "date": "2026-12-07",
+        "value": 1.182915
       },
       "returns": {
-        "1D": -15.193933,
-        "1W": -21.975534,
-        "1M": -40.088787
+        "1D": -7.281184,
+        "1W": -22.741546,
+        "1M": -43.939272
       },
       "history": [
-        {
-          "date": "2025-12-07",
-          "value": 1.243915
-        },
         {
           "date": "2025-12-08",
           "value": 1.198924
@@ -14254,7 +14270,11 @@
         },
         {
           "date": "2026-12-06",
-          "value": 1.244278
+          "value": 1.275809
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1.182915
         }
       ],
       "forum": {
@@ -14269,25 +14289,7 @@
             "created_at": "2026-12-05T12:14:43.492Z",
             "last_activity_at": "2026-12-05T12:14:43.564Z",
             "replies": 0,
-            "views": 152
-          },
-          {
-            "id": 2539,
-            "title": "[RFC] punkquidity Grant Request: Monthly Morpho Vault Withdrawal Report",
-            "url": "https://forum.morpho.org/t/rfc-punkquidity-grant-request-monthly-morpho-vault-withdrawal-report/2539",
-            "created_at": "2026-11-30T06:52:24.074Z",
-            "last_activity_at": "2026-11-30T06:52:24.152Z",
-            "replies": 0,
-            "views": 57
-          },
-          {
-            "id": 2537,
-            "title": "Grant Proposal: Floor, automatic cap cuts for Morpho vaults when a collateral's bridge setup breaks",
-            "url": "https://forum.morpho.org/t/grant-proposal-floor-automatic-cap-cuts-for-morpho-vaults-when-a-collaterals-bridge-setup-breaks/2537",
-            "created_at": "2026-11-30T06:50:50.162Z",
-            "last_activity_at": "2026-11-30T06:50:50.253Z",
-            "replies": 0,
-            "views": 35
+            "views": 171
           }
         ],
         "recently_refreshed_topics": [
@@ -14298,7 +14300,7 @@
             "created_at": "2026-06-08T18:52:01.874Z",
             "last_activity_at": "2026-12-05T13:15:08.429Z",
             "replies": 43,
-            "views": 1896
+            "views": 1900
           },
           {
             "id": 2534,
@@ -14307,7 +14309,7 @@
             "created_at": "2026-11-29T07:00:41.598Z",
             "last_activity_at": "2026-12-05T09:32:13.646Z",
             "replies": 5,
-            "views": 58
+            "views": 62
           },
           {
             "id": 2472,
@@ -14316,7 +14318,7 @@
             "created_at": "2026-11-11T19:42:32.076Z",
             "last_activity_at": "2026-12-02T14:46:08.972Z",
             "replies": 3,
-            "views": 232
+            "views": 234
           }
         ]
       },
@@ -14335,19 +14337,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-06",
-        "value": 0.787797
+        "date": "2026-12-07",
+        "value": 0.753759
       },
       "returns": {
-        "1D": 17.764968,
-        "1W": 15.938943,
-        "1M": -20.172565
+        "1D": -2.705623,
+        "1W": 9.684578,
+        "1M": -25.428208
       },
       "history": [
-        {
-          "date": "2025-12-07",
-          "value": 3.893446
-        },
         {
           "date": "2025-12-08",
           "value": 3.942477
@@ -15802,7 +15800,11 @@
         },
         {
           "date": "2026-12-06",
-          "value": 0.787797
+          "value": 0.77472
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.753759
         }
       ],
       "forum": {
@@ -15836,7 +15838,7 @@
             "created_at": "2026-04-27T17:08:51.340Z",
             "last_activity_at": "2026-12-04T17:56:18.155Z",
             "replies": 2,
-            "views": 178
+            "views": 180
           }
         ]
       },
@@ -15855,19 +15857,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-06",
-        "value": 3.867114
+        "date": "2026-12-07",
+        "value": 4.082823
       },
       "returns": {
-        "1D": 3.811769,
-        "1W": -17.409154,
-        "1M": -43.225907
+        "1D": 8.903711,
+        "1W": -12.217743,
+        "1M": -40.664258
       },
       "history": [
-        {
-          "date": "2025-12-07",
-          "value": 5.56304
-        },
         {
           "date": "2025-12-08",
           "value": 5.448078
@@ -17322,7 +17320,11 @@
         },
         {
           "date": "2026-12-06",
-          "value": 3.867114
+          "value": 3.749021
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.082823
         }
       ],
       "forum": {
@@ -17337,10 +17339,19 @@
             "created_at": "2026-12-03T11:58:28.848Z",
             "last_activity_at": "2026-12-04T05:01:02.625Z",
             "replies": 1,
-            "views": 34
+            "views": 43
           }
         ],
         "recently_refreshed_topics": [
+          {
+            "id": 24878,
+            "title": "Uniswap Foundation Security Fund (UFSF): Announcement Thread",
+            "url": "https://gov.uniswap.org/t/uniswap-foundation-security-fund-ufsf-announcement-thread/24878",
+            "created_at": "2024-11-05T13:42:16.666Z",
+            "last_activity_at": "2026-12-06T11:41:47.190Z",
+            "replies": 47,
+            "views": 2733
+          },
           {
             "id": 26123,
             "title": "[RFC] Introduction and Advice: \"Seeds & Bones\" Web3 Survival MOBA on Unichain & Ecosystem Grant Inquiry / General Guidance",
@@ -17348,7 +17359,7 @@
             "created_at": "2026-06-14T03:00:12.974Z",
             "last_activity_at": "2026-12-04T23:51:34.198Z",
             "replies": 2,
-            "views": 236
+            "views": 238
           },
           {
             "id": 26137,
@@ -17357,16 +17368,7 @@
             "created_at": "2026-06-26T13:05:03.063Z",
             "last_activity_at": "2026-12-04T19:06:27.355Z",
             "replies": 20,
-            "views": 794
-          },
-          {
-            "id": 26297,
-            "title": "[Discussion] Should v4 hooks on Robinhood Chain standardize session-aware pricing?",
-            "url": "https://gov.uniswap.org/t/discussion-should-v4-hooks-on-robinhood-chain-standardize-session-aware-pricing/26297",
-            "created_at": "2026-10-06T07:07:36.551Z",
-            "last_activity_at": "2026-12-03T19:20:33.306Z",
-            "replies": 8,
-            "views": 274
+            "views": 795
           }
         ]
       },
@@ -17385,19 +17387,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-06",
-        "value": 0.190487
+        "date": "2026-12-07",
+        "value": 0.204022
       },
       "returns": {
-        "1D": 4.633292,
-        "1W": -20.201165,
-        "1M": -40.552695
+        "1D": 10.468466,
+        "1W": -12.598584,
+        "1M": -37.386986
       },
       "history": [
-        {
-          "date": "2025-12-07",
-          "value": 0.576395
-        },
         {
           "date": "2025-12-08",
           "value": 0.571875
@@ -18852,7 +18850,11 @@
         },
         {
           "date": "2026-12-06",
-          "value": 0.190487
+          "value": 0.184688
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.204022
         }
       ],
       "forum": {
@@ -18867,7 +18869,7 @@
             "created_at": "2026-12-06T05:11:25.351Z",
             "last_activity_at": "2026-12-06T05:11:25.466Z",
             "replies": 0,
-            "views": 17
+            "views": 45
           },
           {
             "id": 12262,
@@ -18876,7 +18878,7 @@
             "created_at": "2026-12-04T18:59:32.589Z",
             "last_activity_at": "2026-12-04T18:59:32.691Z",
             "replies": 0,
-            "views": 55
+            "views": 61
           },
           {
             "id": 12261,
@@ -18885,7 +18887,7 @@
             "created_at": "2026-12-04T17:29:57.017Z",
             "last_activity_at": "2026-12-04T17:29:57.138Z",
             "replies": 0,
-            "views": 34
+            "views": 41
           },
           {
             "id": 12260,
@@ -18894,7 +18896,7 @@
             "created_at": "2026-12-04T15:47:06.286Z",
             "last_activity_at": "2026-12-04T15:47:06.368Z",
             "replies": 0,
-            "views": 114
+            "views": 120
           },
           {
             "id": 12259,
@@ -18903,36 +18905,36 @@
             "created_at": "2026-12-03T20:54:40.910Z",
             "last_activity_at": "2026-12-05T19:55:37.123Z",
             "replies": 6,
-            "views": 77
+            "views": 83
           }
         ],
         "recently_refreshed_topics": [
+          {
+            "id": 8333,
+            "title": "Community Staking Module Committee",
+            "url": "https://research.lido.fi/t/community-staking-module-committee/8333",
+            "created_at": "2024-09-10T10:15:21.543Z",
+            "last_activity_at": "2026-12-07T09:04:30.505Z",
+            "replies": 55,
+            "views": 2082
+          },
           {
             "id": 12209,
             "title": "RFP: open Ethereum validator signers for on-prem and isolated hardware",
             "url": "https://research.lido.fi/t/rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware/12209",
             "created_at": "2026-11-18T19:34:20.599Z",
-            "last_activity_at": "2026-12-06T05:25:35.688Z",
-            "replies": 13,
-            "views": 491
+            "last_activity_at": "2026-12-06T15:32:05.516Z",
+            "replies": 14,
+            "views": 519
           },
           {
-            "id": 12250,
-            "title": "Lido Automation Owner Multisig: Scope and Signers",
-            "url": "https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250",
-            "created_at": "2026-12-01T12:41:45.050Z",
-            "last_activity_at": "2026-12-05T18:18:50.779Z",
-            "replies": 6,
-            "views": 86
-          },
-          {
-            "id": 12010,
-            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
-            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
-            "created_at": "2026-10-09T11:45:22.868Z",
-            "last_activity_at": "2026-12-05T16:08:24.750Z",
-            "replies": 5,
-            "views": 265
+            "id": 11987,
+            "title": "Unveiling Lido Lend: Security-First Lending",
+            "url": "https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987",
+            "created_at": "2026-10-07T15:02:17.910Z",
+            "last_activity_at": "2026-12-06T15:31:55.517Z",
+            "replies": 50,
+            "views": 4090
           }
         ]
       },
