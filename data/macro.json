@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T11:52:06.868168+00:00",
+  "generated_at": "2026-12-09T12:46:03.832464+00:00",
   "period": {
-    "start": "2025-12-08",
-    "end": "2026-12-08"
+    "start": "2025-12-09",
+    "end": "2026-12-09"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -19,19 +19,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.01
       },
       "returns": {
-        "1D": -1.377953,
-        "1W": 1.417004,
-        "1M": 2.244898
+        "1D": 0.0,
+        "1W": 1.622718,
+        "1M": 3.08642
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 4.17
-        },
         {
           "date": "2025-12-09",
           "value": 4.18
@@ -1023,6 +1019,10 @@
         {
           "date": "2026-12-04",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
         }
       ]
     },
@@ -1038,19 +1038,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 104.855003
+        "date": "2026-12-09",
+        "value": 104.703003
       },
       "returns": {
-        "1D": 0.20547,
-        "1W": 0.128917,
-        "1M": 2.497556
+        "1D": -0.035321,
+        "1W": -0.130669,
+        "1M": 3.003444
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 99.089996
-        },
         {
           "date": "2025-12-09",
           "value": 99.220001
@@ -2053,7 +2049,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 104.855003
+          "value": 104.739998
+        },
+        {
+          "date": "2026-12-09",
+          "value": 104.703003
         }
       ]
     },
@@ -2069,19 +2069,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 4.79
       },
       "returns": {
-        "1D": -1.440329,
-        "1W": 2.132196,
-        "1M": 4.585153
+        "1D": 0.0,
+        "1W": 1.054852,
+        "1M": 6.208426
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 3.57
-        },
         {
           "date": "2025-12-09",
           "value": 3.61
@@ -3073,6 +3069,10 @@
         {
           "date": "2026-12-04",
           "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
         }
       ]
     },
@@ -3088,19 +3088,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
-        "value": 3.55
+        "date": "2026-12-07",
+        "value": 3.63
       },
       "returns": {
-        "1D": 2.011494,
-        "1W": -3.532609,
-        "1M": 6.927711
+        "1D": 2.253521,
+        "1W": 0.833333,
+        "1M": 6.140351
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 2.89
-        },
         {
           "date": "2025-12-09",
           "value": 2.89
@@ -4140,6 +4136,10 @@
         {
           "date": "2026-12-04",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
         }
       ]
     },
@@ -4155,19 +4155,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 82.519997
+        "date": "2026-12-09",
+        "value": 82.349998
       },
       "returns": {
-        "1D": 1.139847,
-        "1W": -4.501802,
-        "1M": -9.148965
+        "1D": 0.072909,
+        "1W": -5.333947,
+        "1M": -5.181347
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 58.880001
-        },
         {
           "date": "2025-12-09",
           "value": 58.25
@@ -5170,7 +5166,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 82.519997
+          "value": 82.290001
+        },
+        {
+          "date": "2026-12-09",
+          "value": 82.349998
         }
       ]
     },
@@ -5186,19 +5186,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 5.611
+        "date": "2026-12-09",
+        "value": 5.62
       },
       "returns": {
-        "1D": 2.596453,
-        "1W": 1.944041,
-        "1M": -9.761981
+        "1D": 2.135393,
+        "1W": 0.554661,
+        "1M": -11.195386
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 5.3645
-        },
         {
           "date": "2025-12-09",
           "value": 5.2405
@@ -6201,7 +6197,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 5.611
+          "value": 5.5025
+        },
+        {
+          "date": "2026-12-09",
+          "value": 5.62
         }
       ]
     },
@@ -6217,19 +6217,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 3804.5
+        "date": "2026-12-09",
+        "value": 3800.0
       },
       "returns": {
-        "1D": 0.520502,
-        "1W": 4.873613,
-        "1M": -6.635743
+        "1D": 0.076371,
+        "1W": 3.274901,
+        "1M": -7.643699
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 4217.700195
-        },
         {
           "date": "2025-12-09",
           "value": 4236.200195
@@ -7232,7 +7228,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 3804.5
+          "value": 3797.100098
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3800.0
         }
       ]
     },
@@ -7248,19 +7248,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 22.219999
+        "date": "2026-12-09",
+        "value": 22.65
       },
       "returns": {
-        "1D": -4.471199,
-        "1W": 15.368634,
-        "1M": -13.338534
+        "1D": 3.756299,
+        "1W": 23.23178,
+        "1M": 13.704819
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 16.66
-        },
         {
           "date": "2025-12-09",
           "value": 16.93
@@ -8275,7 +8271,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 22.219999
+          "value": 21.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 22.65
         }
       ]
     },
@@ -8291,19 +8291,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.37
       },
       "returns": {
-        "1D": -0.922509,
-        "1W": 0.750469,
-        "1M": 1.704545
+        "1D": 0.0,
+        "1W": 1.129944,
+        "1M": 2.091255
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 4.81
-        },
         {
           "date": "2025-12-09",
           "value": 4.8
@@ -9295,6 +9291,10 @@
         {
           "date": "2026-12-04",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.37
         }
       ]
     },
@@ -9310,19 +9310,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-07",
-        "value": 7222.540039
+        "date": "2026-12-08",
+        "value": 7257.080078
       },
       "returns": {
-        "1D": -1.021366,
-        "1W": -1.663641,
-        "1M": -2.091945
+        "1D": 0.478226,
+        "1W": -1.986982,
+        "1M": -1.623723
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 6846.509766
-        },
         {
           "date": "2025-12-09",
           "value": 6840.509766
@@ -10322,6 +10318,10 @@
         {
           "date": "2026-12-07",
           "value": 7222.540039
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7257.080078
         }
       ]
     },
@@ -10337,19 +10337,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-07",
-        "value": 23826.039062
+        "date": "2026-12-08",
+        "value": 24026.109375
       },
       "returns": {
-        "1D": -1.491477,
-        "1W": -2.668272,
-        "1M": -3.065127
+        "1D": 0.839713,
+        "1W": -3.120725,
+        "1M": -2.251152
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 23545.900391
-        },
         {
           "date": "2025-12-09",
           "value": 23576.490234
@@ -11349,6 +11345,10 @@
         {
           "date": "2026-12-07",
           "value": 23826.039062
+        },
+        {
+          "date": "2026-12-08",
+          "value": 24026.109375
         }
       ]
     },
@@ -11364,19 +11364,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 47838.828125
+        "date": "2026-12-09",
+        "value": 49410.828125
       },
       "returns": {
-        "1D": 0.918487,
-        "1W": -19.762565,
-        "1M": -35.859685
+        "1D": 4.468117,
+        "1W": -16.065036,
+        "1M": -34.314331
       },
       "history": [
-        {
-          "date": "2025-12-08",
-          "value": 90640.203125
-        },
         {
           "date": "2025-12-09",
           "value": 92691.710938
@@ -12835,7 +12831,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 47838.828125
+          "value": 47297.519531
+        },
+        {
+          "date": "2026-12-09",
+          "value": 49410.828125
         }
       ]
     },
@@ -12851,19 +12851,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 1.344808
+        "date": "2026-12-09",
+        "value": 1.223929
       },
       "returns": {
-        "1D": 9.554429,
-        "1W": -13.61561,
-        "1M": -35.986215
+        "1D": -4.774246,
+        "1W": -22.10213,
+        "1M": -39.198063
       },
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 1.206619
-        },
         {
           "date": "2025-12-10",
           "value": 1.288776
@@ -14318,7 +14314,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 1.344808
+          "value": 1.285292
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1.223929
         }
       ],
       "forum": {
@@ -14333,27 +14333,27 @@
             "created_at": "2026-12-05T12:14:43.492Z",
             "last_activity_at": "2026-12-05T12:14:43.564Z",
             "replies": 0,
-            "views": 189
+            "views": 210
           }
         ],
         "recently_refreshed_topics": [
-          {
-            "id": 2301,
-            "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
-            "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
-            "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-12-08T08:43:56.002Z",
-            "replies": 45,
-            "views": 1912
-          },
           {
             "id": 2534,
             "title": "[RFC] Underkeel Grant Request: Open Exit Cost Monitor for Morpho Markets on Base",
             "url": "https://forum.morpho.org/t/rfc-underkeel-grant-request-open-exit-cost-monitor-for-morpho-markets-on-base/2534",
             "created_at": "2026-11-29T07:00:41.598Z",
-            "last_activity_at": "2026-12-05T09:32:13.646Z",
-            "replies": 5,
-            "views": 67
+            "last_activity_at": "2026-12-09T09:17:28.798Z",
+            "replies": 7,
+            "views": 80
+          },
+          {
+            "id": 2301,
+            "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
+            "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
+            "created_at": "2026-06-08T18:52:01.874Z",
+            "last_activity_at": "2026-12-08T21:02:21.735Z",
+            "replies": 46,
+            "views": 1928
           },
           {
             "id": 2472,
@@ -14362,7 +14362,7 @@
             "created_at": "2026-11-11T19:42:32.076Z",
             "last_activity_at": "2026-12-02T14:46:08.972Z",
             "replies": 3,
-            "views": 239
+            "views": 246
           }
         ]
       },
@@ -14381,19 +14381,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 0.720182
+        "date": "2026-12-09",
+        "value": 0.692168
       },
       "returns": {
-        "1D": -10.454973,
-        "1W": -45.542906,
-        "1M": -26.543597
+        "1D": -7.820811,
+        "1W": -44.08386,
+        "1M": -24.459229
       },
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 3.930401
-        },
         {
           "date": "2025-12-10",
           "value": 3.938387
@@ -15848,7 +15844,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 0.720182
+          "value": 0.750894
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.692168
         }
       ],
       "forum": {
@@ -15862,9 +15862,9 @@
             "title": "Re7 Labs Cluster USDC – Stuck Funds – E_InsufficientCash (Avalanche)",
             "url": "https://forum.euler.finance/t/re7-labs-cluster-usdc-stuck-funds-e-insufficientcash-avalanche/1760",
             "created_at": "2025-12-09T08:16:23.188Z",
-            "last_activity_at": "2026-12-07T16:10:20.642Z",
-            "replies": 2,
-            "views": 544
+            "last_activity_at": "2026-12-09T03:37:52.008Z",
+            "replies": 3,
+            "views": 551
           },
           {
             "id": 1869,
@@ -15873,7 +15873,7 @@
             "created_at": "2026-09-08T14:26:06.707Z",
             "last_activity_at": "2026-12-04T23:13:13.058Z",
             "replies": 1,
-            "views": 165
+            "views": 169
           },
           {
             "id": 1862,
@@ -15882,7 +15882,7 @@
             "created_at": "2026-08-09T02:34:47.649Z",
             "last_activity_at": "2026-12-04T22:19:10.237Z",
             "replies": 2,
-            "views": 100
+            "views": 101
           }
         ]
       },
@@ -15901,19 +15901,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 3.980639
+        "date": "2026-12-09",
+        "value": 3.901392
       },
       "returns": {
-        "1D": -0.642922,
-        "1W": -17.473558,
-        "1M": -44.840345
+        "1D": -0.191257,
+        "1W": -18.907782,
+        "1M": -42.457337
       },
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 5.615096
-        },
         {
           "date": "2025-12-10",
           "value": 5.751544
@@ -17368,7 +17364,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 3.980639
+          "value": 3.908868
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.901392
         }
       ],
       "forum": {
@@ -17381,9 +17381,9 @@
             "title": "Everyday UNI holders and delegation: what they don't realize, from the wallet-support side",
             "url": "https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377",
             "created_at": "2026-12-03T11:58:28.848Z",
-            "last_activity_at": "2026-12-04T05:01:02.625Z",
-            "replies": 1,
-            "views": 54
+            "last_activity_at": "2026-12-09T02:06:10.834Z",
+            "replies": 2,
+            "views": 62
           }
         ],
         "recently_refreshed_topics": [
@@ -17394,7 +17394,7 @@
             "created_at": "2024-11-05T13:42:16.666Z",
             "last_activity_at": "2026-12-06T11:41:47.190Z",
             "replies": 47,
-            "views": 2743
+            "views": 2753
           },
           {
             "id": 26123,
@@ -17403,7 +17403,7 @@
             "created_at": "2026-06-14T03:00:12.974Z",
             "last_activity_at": "2026-12-04T23:51:34.198Z",
             "replies": 2,
-            "views": 240
+            "views": 244
           },
           {
             "id": 26137,
@@ -17412,7 +17412,7 @@
             "created_at": "2026-06-26T13:05:03.063Z",
             "last_activity_at": "2026-12-04T19:06:27.355Z",
             "replies": 20,
-            "views": 803
+            "views": 809
           }
         ]
       },
@@ -17431,19 +17431,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-08",
-        "value": 0.197068
+        "date": "2026-12-09",
+        "value": 0.194088
       },
       "returns": {
-        "1D": -1.261612,
-        "1W": -17.754685,
-        "1M": -39.589349
+        "1D": -1.957436,
+        "1W": -18.310037,
+        "1M": -37.967867
       },
       "history": [
-        {
-          "date": "2025-12-09",
-          "value": 0.598275
-        },
         {
           "date": "2025-12-10",
           "value": 0.63593
@@ -18898,7 +18894,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 0.197068
+          "value": 0.197963
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.194088
         }
       ],
       "forum": {
@@ -18907,13 +18907,22 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 12277,
+            "title": "LIP-43: Ensuring Compatibility with Ethereum's Glamsterdam Upgrade",
+            "url": "https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277",
+            "created_at": "2026-12-09T12:32:41.209Z",
+            "last_activity_at": "2026-12-09T12:32:41.310Z",
+            "replies": 0,
+            "views": 7
+          },
+          {
             "id": 12265,
             "title": "LEGO Grant Proposal: Lodestar Remote-Signer",
             "url": "https://research.lido.fi/t/lego-grant-proposal-lodestar-remote-signer/12265",
             "created_at": "2026-12-06T05:11:25.351Z",
-            "last_activity_at": "2026-12-07T16:22:05.384Z",
-            "replies": 1,
-            "views": 72
+            "last_activity_at": "2026-12-09T09:05:16.820Z",
+            "replies": 2,
+            "views": 89
           },
           {
             "id": 12262,
@@ -18931,7 +18940,7 @@
             "created_at": "2026-12-04T17:29:57.017Z",
             "last_activity_at": "2026-12-04T17:29:57.138Z",
             "replies": 0,
-            "views": 51
+            "views": 53
           },
           {
             "id": 12260,
@@ -18940,45 +18949,36 @@
             "created_at": "2026-12-04T15:47:06.286Z",
             "last_activity_at": "2026-12-07T16:22:02.234Z",
             "replies": 1,
-            "views": 138
-          },
-          {
-            "id": 12259,
-            "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-ledger-secure-element/12259",
-            "created_at": "2026-12-03T20:54:40.910Z",
-            "last_activity_at": "2026-12-07T16:22:11.846Z",
-            "replies": 7,
-            "views": 104
+            "views": 149
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 9923,
-            "title": "SSV IM x Lido incentives distribution",
-            "url": "https://research.lido.fi/t/ssv-im-x-lido-incentives-distribution/9923",
-            "created_at": "2025-04-16T09:45:42.054Z",
-            "last_activity_at": "2026-12-08T10:06:55.059Z",
-            "replies": 36,
-            "views": 1661
+            "id": 7858,
+            "title": "Establish a Public Delegate Platform and Delegate Incentivization Program",
+            "url": "https://research.lido.fi/t/establish-a-public-delegate-platform-and-delegate-incentivization-program/7858",
+            "created_at": "2024-07-18T07:09:37.704Z",
+            "last_activity_at": "2026-12-09T11:38:02.607Z",
+            "replies": 97,
+            "views": 5179
           },
           {
-            "id": 12209,
-            "title": "RFP: open Ethereum validator signers for on-prem and isolated hardware",
-            "url": "https://research.lido.fi/t/rfp-open-ethereum-validator-signers-for-on-prem-and-isolated-hardware/12209",
-            "created_at": "2026-11-18T19:34:20.599Z",
-            "last_activity_at": "2026-12-08T09:06:19.237Z",
-            "replies": 17,
-            "views": 581
+            "id": 12237,
+            "title": "2027 Ecosystem Grant Request (EGG) of $35M Baseline: Executing GOOSE-4",
+            "url": "https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/12237",
+            "created_at": "2026-11-30T18:25:38.035Z",
+            "last_activity_at": "2026-12-09T11:34:38.711Z",
+            "replies": 15,
+            "views": 527
           },
           {
-            "id": 4279,
-            "title": "Proposal to approve Lido DAO Treasury Management Principles and authorize the formation of a Treasury Management Committee",
-            "url": "https://research.lido.fi/t/proposal-to-approve-lido-dao-treasury-management-principles-and-authorize-the-formation-of-a-treasury-management-committee/4279",
-            "created_at": "2023-04-04T13:32:44.334Z",
-            "last_activity_at": "2026-12-08T08:17:28.181Z",
-            "replies": 42,
-            "views": 12898
+            "id": 12236,
+            "title": "GOOSE-4: Lido DAO Goals for 2027",
+            "url": "https://research.lido.fi/t/goose-4-lido-dao-goals-for-2027/12236",
+            "created_at": "2026-11-30T17:28:29.200Z",
+            "last_activity_at": "2026-12-09T08:55:02.608Z",
+            "replies": 2,
+            "views": 292
           }
         ]
       },
@@ -18989,9 +18989,9 @@
   "currencies": {
     "source": "Frankfurter / ECB reference rates",
     "basis": "Equal-weight geometric basket of the other 19 currencies",
-    "base_date": "2025-12-08",
-    "previous_date": "2026-12-04",
-    "latest_date": "2026-12-07",
+    "base_date": "2025-12-09",
+    "previous_date": "2026-12-07",
+    "latest_date": "2026-12-08",
     "significant_1d_pct": 1.0,
     "status": "fresh",
     "error": null,
@@ -19002,11 +19002,11 @@
         "region": "United States",
         "chart_url": "https://www.tradingview.com/symbols/TVC-DXY/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 102.738749
+          "date": "2026-12-08",
+          "basket_index": 102.758947
         },
         "returns": {
-          "1D": -0.407997
+          "1D": 0.190262
         }
       },
       {
@@ -19015,11 +19015,11 @@
         "region": "Euro area",
         "chart_url": "https://www.tradingview.com/symbols/EURUSD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 95.421275
+          "date": "2026-12-08",
+          "basket_index": 95.420063
         },
         "returns": {
-          "1D": 0.212862
+          "1D": 0.00611
         }
       },
       {
@@ -19028,11 +19028,11 @@
         "region": "Japan",
         "chart_url": "https://www.tradingview.com/symbols/USDJPY/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 99.451794
+          "date": "2026-12-08",
+          "basket_index": 99.865949
         },
         "returns": {
-          "1D": -0.002814
+          "1D": 0.039287
         }
       },
       {
@@ -19041,11 +19041,11 @@
         "region": "United Kingdom",
         "chart_url": "https://www.tradingview.com/symbols/GBPUSD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 99.976901
+          "date": "2026-12-08",
+          "basket_index": 100.068415
         },
         "returns": {
-          "1D": -0.111208
+          "1D": 0.232734
         }
       },
       {
@@ -19054,11 +19054,11 @@
         "region": "China",
         "chart_url": "https://www.tradingview.com/symbols/USDCNY/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 109.275944
+          "date": "2026-12-08",
+          "basket_index": 109.102808
         },
         "returns": {
-          "1D": -0.330932
+          "1D": 0.067
         }
       },
       {
@@ -19067,11 +19067,11 @@
         "region": "Switzerland",
         "chart_url": "https://www.tradingview.com/symbols/USDCHF/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 96.821045
+          "date": "2026-12-08",
+          "basket_index": 96.578817
         },
         "returns": {
-          "1D": -0.197627
+          "1D": -0.209148
         }
       },
       {
@@ -19080,11 +19080,11 @@
         "region": "Australia",
         "chart_url": "https://www.tradingview.com/symbols/AUDUSD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 101.933337
+          "date": "2026-12-08",
+          "basket_index": 101.79149
         },
         "returns": {
-          "1D": -0.027878
+          "1D": -0.031724
         }
       },
       {
@@ -19093,11 +19093,11 @@
         "region": "Canada",
         "chart_url": "https://www.tradingview.com/symbols/USDCAD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 99.607155
+          "date": "2026-12-08",
+          "basket_index": 99.613894
         },
         "returns": {
-          "1D": -0.024521
+          "1D": -0.142472
         }
       },
       {
@@ -19106,11 +19106,11 @@
         "region": "Hong Kong SAR",
         "chart_url": "https://www.tradingview.com/symbols/USDHKD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 101.99895
+          "date": "2026-12-08",
+          "basket_index": 102.078128
         },
         "returns": {
-          "1D": -0.410674
+          "1D": 0.225276
         }
       },
       {
@@ -19119,11 +19119,11 @@
         "region": "Singapore",
         "chart_url": "https://www.tradingview.com/symbols/USDSGD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 102.989645
+          "date": "2026-12-08",
+          "basket_index": 103.043309
         },
         "returns": {
-          "1D": -0.148571
+          "1D": 0.173954
         }
       },
       {
@@ -19132,11 +19132,11 @@
         "region": "India",
         "chart_url": "https://www.tradingview.com/symbols/USDINR/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 99.603963
+          "date": "2026-12-08",
+          "basket_index": 99.605441
         },
         "returns": {
-          "1D": -0.125346
+          "1D": 0.406808
         }
       },
       {
@@ -19145,11 +19145,11 @@
         "region": "South Korea",
         "chart_url": "https://www.tradingview.com/symbols/USDKRW/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 115.456667
+          "date": "2026-12-08",
+          "basket_index": 115.058827
         },
         "returns": {
-          "1D": 0.193622
+          "1D": -0.340599
         }
       },
       {
@@ -19158,11 +19158,11 @@
         "region": "Sweden",
         "chart_url": "https://www.tradingview.com/symbols/USDSEK/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 93.054449
+          "date": "2026-12-08",
+          "basket_index": 92.47176
         },
         "returns": {
-          "1D": 0.41998
+          "1D": -0.158014
         }
       },
       {
@@ -19171,11 +19171,11 @@
         "region": "Mexico",
         "chart_url": "https://www.tradingview.com/symbols/USDMXN/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 93.933658
+          "date": "2026-12-08",
+          "basket_index": 93.977424
         },
         "returns": {
-          "1D": -0.410115
+          "1D": -0.295229
         }
       },
       {
@@ -19184,11 +19184,11 @@
         "region": "New Zealand",
         "chart_url": "https://www.tradingview.com/symbols/NZDUSD/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 95.480642
+          "date": "2026-12-08",
+          "basket_index": 95.617405
         },
         "returns": {
-          "1D": 0.203537
+          "1D": 0.252951
         }
       },
       {
@@ -19197,11 +19197,11 @@
         "region": "Norway",
         "chart_url": "https://www.tradingview.com/symbols/USDNOK/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 105.187771
+          "date": "2026-12-08",
+          "basket_index": 105.674356
         },
         "returns": {
-          "1D": 0.257886
+          "1D": 0.483321
         }
       },
       {
@@ -19210,11 +19210,11 @@
         "region": "Brazil",
         "chart_url": "https://www.tradingview.com/symbols/USDBRL/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 97.598289
+          "date": "2026-12-08",
+          "basket_index": 97.14792
         },
         "returns": {
-          "1D": -0.118604
+          "1D": -1.198063
         }
       },
       {
@@ -19223,11 +19223,11 @@
         "region": "South Africa",
         "chart_url": "https://www.tradingview.com/symbols/USDZAR/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 100.056137
+          "date": "2026-12-08",
+          "basket_index": 100.578501
         },
         "returns": {
-          "1D": 0.147706
+          "1D": 0.027439
         }
       },
       {
@@ -19236,11 +19236,11 @@
         "region": "Poland",
         "chart_url": "https://www.tradingview.com/symbols/USDPLN/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 90.904825
+          "date": "2026-12-08",
+          "basket_index": 90.50423
         },
         "returns": {
-          "1D": 0.667034
+          "1D": -0.426794
         }
       },
       {
@@ -19249,11 +19249,11 @@
         "region": "Malaysia",
         "chart_url": "https://www.tradingview.com/symbols/USDMYR/",
         "latest": {
-          "date": "2026-12-07",
-          "basket_index": 101.440266
+          "date": "2026-12-08",
+          "basket_index": 102.041004
         },
         "returns": {
-          "1D": 0.221658
+          "1D": 0.712237
         }
       }
     ]
