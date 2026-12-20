@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T06:11:02.591487+00:00",
+  "generated_at": "2026-12-20T06:18:19.709986+00:00",
   "period": {
-    "start": "2025-12-19",
-    "end": "2026-12-19"
+    "start": "2025-12-20",
+    "end": "2026-12-20"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -28,10 +28,6 @@
         "1M": -2.156863
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 4.16
-        },
         {
           "date": "2025-12-22",
           "value": 4.17
@@ -1047,10 +1043,6 @@
         "1M": 2.339688
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 98.599998
-        },
         {
           "date": "2025-12-22",
           "value": 98.290001
@@ -2075,10 +2067,6 @@
       },
       "history": [
         {
-          "date": "2025-12-19",
-          "value": 3.48
-        },
-        {
           "date": "2025-12-22",
           "value": 3.44
         },
@@ -3093,10 +3081,6 @@
         "1M": 8.163265
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 2.9
-        },
         {
           "date": "2025-12-22",
           "value": 2.88
@@ -4152,18 +4136,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-18",
-        "value": 81.25
+        "value": 80.690002
       },
       "returns": {
-        "1D": -0.318982,
-        "1W": 5.246118,
-        "1M": -2.414127
+        "1D": -1.006012,
+        "1W": 4.520732,
+        "1M": -3.086716
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 56.66
-        },
         {
           "date": "2025-12-22",
           "value": 58.009998
@@ -5162,7 +5142,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 81.25
+          "value": 80.690002
         }
       ]
     },
@@ -5179,18 +5159,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-18",
-        "value": 5.383
+        "value": 5.45
       },
       "returns": {
-        "1D": -0.526656,
-        "1W": -0.111338,
-        "1M": -4.885591
+        "1D": 0.711448,
+        "1W": 1.131935,
+        "1M": -3.70174
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 5.4395
-        },
         {
           "date": "2025-12-22",
           "value": 5.4375
@@ -6189,7 +6165,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 5.383
+          "value": 5.45
         }
       ]
     },
@@ -6214,10 +6190,6 @@
         "1M": -1.710361
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 4387.299805
-        },
         {
           "date": "2025-12-22",
           "value": 4469.399902
@@ -7241,10 +7213,6 @@
         "1M": -29.193812
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 14.91
-        },
         {
           "date": "2025-12-22",
           "value": 14.08
@@ -8281,10 +8249,6 @@
       },
       "history": [
         {
-          "date": "2025-12-19",
-          "value": 4.82
-        },
-        {
           "date": "2025-12-22",
           "value": 4.84
         },
@@ -9299,10 +9263,6 @@
         "1M": -0.304491
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 6834.5
-        },
         {
           "date": "2025-12-22",
           "value": 6878.490234
@@ -10327,10 +10287,6 @@
       },
       "history": [
         {
-          "date": "2025-12-19",
-          "value": 23307.619141
-        },
-        {
           "date": "2025-12-22",
           "value": 23428.830078
         },
@@ -11344,19 +11300,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-19",
-        "value": 47149.691406
+        "date": "2026-12-20",
+        "value": 46581.910156
       },
       "returns": {
-        "1D": 5.309407,
-        "1W": -0.950318,
-        "1M": -23.831495
+        "1D": 1.923474,
+        "1W": -2.109587,
+        "1M": -20.777691
       },
       "history": [
-        {
-          "date": "2025-12-19",
-          "value": 88103.382812
-        },
         {
           "date": "2025-12-20",
           "value": 88344.0
@@ -12810,8 +12762,12 @@
           "value": 44772.535156
         },
         {
-          "date": "2026-12-19",
-          "value": 47149.691406
+          "date": "2026-12-18",
+          "value": 45702.828125
+        },
+        {
+          "date": "2026-12-20",
+          "value": 46581.910156
         }
       ]
     },
@@ -12827,19 +12783,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-19",
-        "value": 1.617453
+        "date": "2026-12-20",
+        "value": 1.73875
       },
       "returns": {
-        "1D": 13.415219,
-        "1W": 25.368793,
-        "1M": -4.29006
+        "1D": 14.122883,
+        "1W": 35.017922,
+        "1M": 6.212394
       },
       "history": [
-        {
-          "date": "2025-12-20",
-          "value": 1.21714
-        },
         {
           "date": "2025-12-21",
           "value": 1.214202
@@ -14294,7 +14246,11 @@
         },
         {
           "date": "2026-12-19",
-          "value": 1.617453
+          "value": 1.523577
+        },
+        {
+          "date": "2026-12-20",
+          "value": 1.73875
         }
       ],
       "forum": {
@@ -14309,7 +14265,7 @@
             "created_at": "2026-12-18T10:05:24.382Z",
             "last_activity_at": "2026-12-18T10:05:24.497Z",
             "replies": 0,
-            "views": 23
+            "views": 27
           },
           {
             "id": 2581,
@@ -14318,7 +14274,7 @@
             "created_at": "2026-12-17T10:46:40.629Z",
             "last_activity_at": "2026-12-17T10:46:40.693Z",
             "replies": 0,
-            "views": 96
+            "views": 100
           },
           {
             "id": 2579,
@@ -14354,9 +14310,9 @@
             "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
             "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
             "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-12-18T10:03:45.960Z",
-            "replies": 70,
-            "views": 2197
+            "last_activity_at": "2026-12-19T20:11:08.922Z",
+            "replies": 72,
+            "views": 2215
           },
           {
             "id": 2572,
@@ -14365,7 +14321,7 @@
             "created_at": "2026-12-15T13:57:16.302Z",
             "last_activity_at": "2026-12-15T13:57:16.468Z",
             "replies": 0,
-            "views": 21
+            "views": 22
           },
           {
             "id": 2551,
@@ -14374,7 +14330,7 @@
             "created_at": "2026-12-05T12:14:43.492Z",
             "last_activity_at": "2026-12-15T13:56:03.460Z",
             "replies": 4,
-            "views": 287
+            "views": 288
           }
         ]
       },
@@ -14393,19 +14349,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-19",
-        "value": 0.741092
+        "date": "2026-12-20",
+        "value": 0.708366
       },
       "returns": {
-        "1D": 5.561744,
-        "1W": 3.876888,
-        "1M": -12.568205
+        "1D": -2.192625,
+        "1W": 2.337078,
+        "1M": -15.6945
       },
       "history": [
-        {
-          "date": "2025-12-20",
-          "value": 3.052453
-        },
         {
           "date": "2025-12-21",
           "value": 3.00875
@@ -15860,7 +15812,11 @@
         },
         {
           "date": "2026-12-19",
-          "value": 0.741092
+          "value": 0.724246
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0.708366
         }
       ],
       "forum": {
@@ -15884,16 +15840,7 @@
             "created_at": "2026-12-16T07:55:07.078Z",
             "last_activity_at": "2026-12-16T07:55:07.121Z",
             "replies": 0,
-            "views": 5
-          },
-          {
-            "id": 2120,
-            "title": "Clearstar Fusion — Base 100% WETH Utilization & Low IRM Cap",
-            "url": "https://forum.euler.finance/t/clearstar-fusion-base-100-weth-utilization-low-irm-cap/2120",
-            "created_at": "2026-12-12T14:19:33.429Z",
-            "last_activity_at": "2026-12-14T13:05:22.595Z",
-            "replies": 1,
-            "views": 34
+            "views": 6
           }
         ],
         "recently_refreshed_topics": [
@@ -15904,7 +15851,7 @@
             "created_at": "2026-02-23T16:51:29.247Z",
             "last_activity_at": "2026-12-18T08:23:01.596Z",
             "replies": 2,
-            "views": 255
+            "views": 256
           },
           {
             "id": 1807,
@@ -15913,7 +15860,7 @@
             "created_at": "2026-02-04T04:57:54.767Z",
             "last_activity_at": "2026-12-18T01:50:38.682Z",
             "replies": 6,
-            "views": 312
+            "views": 318
           },
           {
             "id": 1825,
@@ -15922,7 +15869,7 @@
             "created_at": "2026-03-04T16:53:46.598Z",
             "last_activity_at": "2026-12-18T00:45:49.431Z",
             "replies": 3,
-            "views": 159
+            "views": 162
           }
         ]
       },
@@ -15941,19 +15888,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-19",
-        "value": 4.423547
+        "date": "2026-12-20",
+        "value": 4.463177
       },
       "returns": {
-        "1D": 11.180992,
-        "1W": 17.230765,
-        "1M": -14.641767
+        "1D": 2.453836,
+        "1W": 17.858919,
+        "1M": -9.437265
       },
       "history": [
-        {
-          "date": "2025-12-20",
-          "value": 5.314334
-        },
         {
           "date": "2025-12-21",
           "value": 6.258464
@@ -17408,7 +17351,11 @@
         },
         {
           "date": "2026-12-19",
-          "value": 4.423547
+          "value": 4.356281
+        },
+        {
+          "date": "2026-12-20",
+          "value": 4.463177
         }
       ],
       "forum": {
@@ -17424,7 +17371,7 @@
             "created_at": "2026-12-03T11:58:28.848Z",
             "last_activity_at": "2026-12-16T06:00:04.514Z",
             "replies": 6,
-            "views": 128
+            "views": 135
           },
           {
             "id": 26349,
@@ -17433,7 +17380,7 @@
             "created_at": "2026-11-16T18:16:27.489Z",
             "last_activity_at": "2026-12-15T13:06:46.331Z",
             "replies": 4,
-            "views": 496
+            "views": 518
           },
           {
             "id": 26348,
@@ -17442,7 +17389,7 @@
             "created_at": "2026-11-16T18:12:48.167Z",
             "last_activity_at": "2026-12-15T12:59:14.071Z",
             "replies": 6,
-            "views": 507
+            "views": 529
           }
         ]
       },
@@ -17461,19 +17408,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-19",
-        "value": 0.222761
+        "date": "2026-12-20",
+        "value": 0.225626
       },
       "returns": {
-        "1D": 9.51276,
-        "1W": 17.593556,
-        "1M": -17.508758
+        "1D": 5.195284,
+        "1W": 21.421153,
+        "1M": -13.118516
       },
       "history": [
-        {
-          "date": "2025-12-20",
-          "value": 0.55406
-        },
         {
           "date": "2025-12-21",
           "value": 0.541923
@@ -18928,7 +18871,11 @@
         },
         {
           "date": "2026-12-19",
-          "value": 0.222761
+          "value": 0.214483
+        },
+        {
+          "date": "2026-12-20",
+          "value": 0.225626
         }
       ],
       "forum": {
@@ -18937,13 +18884,22 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 12326,
+            "title": "[Sandgrain Proposal] Read-Only Lido Withdrawal Queue & unstETH Inspector ($850 post-delivery)",
+            "url": "https://research.lido.fi/t/sandgrain-proposal-read-only-lido-withdrawal-queue-unsteth-inspector-850-post-delivery/12326",
+            "created_at": "2026-12-19T15:43:03.697Z",
+            "last_activity_at": "2026-12-19T15:43:03.795Z",
+            "replies": 0,
+            "views": 36
+          },
+          {
             "id": 12323,
             "title": "Request for DAO consideration: compensation for 2,038.29 ETH received by the EL Rewards Vault during a whitehat rescue of a compromised validator withdrawal",
             "url": "https://research.lido.fi/t/request-for-dao-consideration-compensation-for-2-038-29-eth-received-by-the-el-rewards-vault-during-a-whitehat-rescue-of-a-compromised-validator-withdrawal/12323",
             "created_at": "2026-12-18T16:31:11.460Z",
             "last_activity_at": "2026-12-18T19:46:20.020Z",
             "replies": 4,
-            "views": 95
+            "views": 260
           },
           {
             "id": 12305,
@@ -18952,7 +18908,7 @@
             "created_at": "2026-12-14T13:59:18.400Z",
             "last_activity_at": "2026-12-16T18:53:19.820Z",
             "replies": 3,
-            "views": 201
+            "views": 206
           },
           {
             "id": 12304,
@@ -18961,10 +18917,19 @@
             "created_at": "2026-12-14T03:18:09.461Z",
             "last_activity_at": "2026-12-16T08:21:33.107Z",
             "replies": 4,
-            "views": 79
+            "views": 80
           }
         ],
         "recently_refreshed_topics": [
+          {
+            "id": 10229,
+            "title": "High Signal - Confirm your Lido forum account",
+            "url": "https://research.lido.fi/t/high-signal-confirm-your-lido-forum-account/10229",
+            "created_at": "2025-06-19T14:29:11.471Z",
+            "last_activity_at": "2026-12-19T15:39:46.904Z",
+            "replies": 149,
+            "views": 3939
+          },
           {
             "id": 12259,
             "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
@@ -18972,7 +18937,7 @@
             "created_at": "2026-12-03T20:54:40.910Z",
             "last_activity_at": "2026-12-18T19:08:48.107Z",
             "replies": 19,
-            "views": 273
+            "views": 282
           },
           {
             "id": 11597,
@@ -18981,16 +18946,7 @@
             "created_at": "2026-05-28T09:44:50.475Z",
             "last_activity_at": "2026-12-18T16:01:20.425Z",
             "replies": 6,
-            "views": 247
-          },
-          {
-            "id": 8378,
-            "title": "CSM Prover Bot Funding",
-            "url": "https://research.lido.fi/t/csm-prover-bot-funding/8378",
-            "created_at": "2024-09-13T11:40:46.461Z",
-            "last_activity_at": "2026-12-18T15:59:32.569Z",
-            "replies": 18,
-            "views": 735
+            "views": 248
           }
         ]
       },
