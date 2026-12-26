@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T07:39:44.510964+00:00",
+  "generated_at": "2026-12-26T07:15:56.825343+00:00",
   "period": {
-    "start": "2025-12-25",
-    "end": "2026-12-25"
+    "start": "2025-12-26",
+    "end": "2026-12-26"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -11332,19 +11332,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-25",
-        "value": 49552.679688
+        "date": "2026-12-26",
+        "value": 48953.488281
       },
       "returns": {
-        "1D": 0.742432,
-        "1W": 8.423662,
-        "1M": -17.929517
+        "1D": -1.810491,
+        "1W": 4.05266,
+        "1M": -19.078069
       },
       "history": [
-        {
-          "date": "2025-12-25",
-          "value": 87234.742188
-        },
         {
           "date": "2025-12-26",
           "value": 87301.429688
@@ -12803,7 +12799,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 49552.679688
+          "value": 49856.128906
+        },
+        {
+          "date": "2026-12-26",
+          "value": 48953.488281
         }
       ]
     },
@@ -12819,19 +12819,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-25",
-        "value": 1.569727
+        "date": "2026-12-26",
+        "value": 1.560727
       },
       "returns": {
-        "1D": 1.221381,
-        "1W": 10.068689,
-        "1M": 0.248045
+        "1D": 1.184736,
+        "1W": 2.438341,
+        "1M": -2.010056
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 1.119967
-        },
         {
           "date": "2025-12-27",
           "value": 1.173876
@@ -14286,7 +14282,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 1.569727
+          "value": 1.542453
+        },
+        {
+          "date": "2026-12-26",
+          "value": 1.560727
         }
       ],
       "forum": {
@@ -14295,60 +14295,60 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 2633,
+            "title": "[RFC] Aegis Sentinel OS: Self-Hosted, Read-Only Oracle & Circuit-Breaker Shield for Morpho Vaults ($10k Pilot)",
+            "url": "https://forum.morpho.org/t/rfc-aegis-sentinel-os-self-hosted-read-only-oracle-circuit-breaker-shield-for-morpho-vaults-10k-pilot/2633",
+            "created_at": "2026-12-26T07:04:45.049Z",
+            "last_activity_at": "2026-12-26T07:04:45.110Z",
+            "replies": 0,
+            "views": 1
+          },
+          {
             "id": 2611,
             "title": "Skia: Open Collateral-State Registry and Autonomous Agent Settlement Routing",
             "url": "https://forum.morpho.org/t/skia-open-collateral-state-registry-and-autonomous-agent-settlement-routing/2611",
             "created_at": "2026-12-23T13:25:41.202Z",
-            "last_activity_at": "2026-12-23T13:25:41.295Z",
-            "replies": 0,
-            "views": 27
+            "last_activity_at": "2026-12-26T07:02:59.928Z",
+            "replies": 1,
+            "views": 29
           },
           {
             "id": 2606,
             "title": "RockawayX vaults on Morpho: Extending our vault curation mandate to fixed rate markets",
             "url": "https://forum.morpho.org/t/rockawayx-vaults-on-morpho-extending-our-vault-curation-mandate-to-fixed-rate-markets/2606",
             "created_at": "2026-12-23T09:06:43.435Z",
-            "last_activity_at": "2026-12-23T13:27:04.210Z",
-            "replies": 1,
-            "views": 35
-          },
-          {
-            "id": 2584,
-            "title": "[RFC] Morpho Vault V2 Governance & Timelock Monitor — Open Calldata Decoder, Adapter Queue Tracker & Diff Feed (Ethereum + Base)",
-            "url": "https://forum.morpho.org/t/rfc-morpho-vault-v2-governance-timelock-monitor-open-calldata-decoder-adapter-queue-tracker-diff-feed-ethereum-base/2584",
-            "created_at": "2026-12-18T10:05:24.382Z",
-            "last_activity_at": "2026-12-18T10:05:24.497Z",
-            "replies": 0,
-            "views": 47
+            "last_activity_at": "2026-12-26T07:05:37.991Z",
+            "replies": 3,
+            "views": 42
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 2468,
-            "title": "[RFC] Midnight Managed Account - Scoped Authorization and Risk Limits for Morpho Midnight",
-            "url": "https://forum.morpho.org/t/rfc-midnight-managed-account-scoped-authorization-and-risk-limits-for-morpho-midnight/2468",
-            "created_at": "2026-11-09T10:36:20.378Z",
-            "last_activity_at": "2026-12-23T13:26:35.003Z",
-            "replies": 5,
-            "views": 231
+            "id": 1752,
+            "title": "Yearn Curation Methodology",
+            "url": "https://forum.morpho.org/t/yearn-curation-methodology/1752",
+            "created_at": "2025-05-05T12:03:04.000Z",
+            "last_activity_at": "2026-12-26T07:04:06.854Z",
+            "replies": 2,
+            "views": 686
           },
           {
             "id": 2301,
             "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
             "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
             "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-12-23T13:25:56.444Z",
-            "replies": 77,
-            "views": 2296
+            "last_activity_at": "2026-12-26T07:03:14.872Z",
+            "replies": 80,
+            "views": 2307
           },
           {
             "id": 2577,
             "title": "Reviewing Morpho vault transactions from a Safe with Chainwall CLI 0.4.0",
             "url": "https://forum.morpho.org/t/reviewing-morpho-vault-transactions-from-a-safe-with-chainwall-cli-0-4-0/2577",
             "created_at": "2026-12-16T07:44:47.486Z",
-            "last_activity_at": "2026-12-23T13:24:42.043Z",
-            "replies": 1,
-            "views": 16
+            "last_activity_at": "2026-12-26T07:00:48.258Z",
+            "replies": 2,
+            "views": 18
           }
         ]
       },
@@ -14367,19 +14367,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-25",
-        "value": 0.70601
+        "date": "2026-12-26",
+        "value": 0.68368
       },
       "returns": {
-        "1D": 1.112363,
-        "1W": 0.564635,
-        "1M": -6.48131
+        "1D": -3.662944,
+        "1W": -5.601136,
+        "1M": -10.302346
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 2.827563
-        },
         {
           "date": "2025-12-27",
           "value": 2.892415
@@ -15834,7 +15830,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 0.70601
+          "value": 0.709675
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0.68368
         }
       ],
       "forum": {
@@ -15843,26 +15843,25 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 2147,
+            "title": "Is the Cuisinart DCC-3200NAS worth it for daily home brewing?",
+            "url": "https://forum.euler.finance/t/is-the-cuisinart-dcc-3200nas-worth-it-for-daily-home-brewing/2147",
+            "created_at": "2026-12-25T16:18:36.326Z",
+            "last_activity_at": "2026-12-25T16:18:36.363Z",
+            "replies": 0,
+            "views": 2
+          },
+          {
             "id": 2144,
             "title": "[RFC] Liquidity & Ecosystem Allocation Inquiry — RLUSD/USDC (K3 Capital)",
             "url": "https://forum.euler.finance/t/rfc-liquidity-ecosystem-allocation-inquiry-rlusd-usdc-k3-capital/2144",
             "created_at": "2026-12-25T04:17:59.123Z",
             "last_activity_at": "2026-12-25T04:17:59.178Z",
-            "replies": 0,
-            "views": 6
+            "replies": 1,
+            "views": 24
           }
         ],
-        "recently_refreshed_topics": [
-          {
-            "id": 1823,
-            "title": "Reserve Fee Adjustment for Securitize Markets",
-            "url": "https://forum.euler.finance/t/reserve-fee-adjustment-for-securitize-markets/1823",
-            "created_at": "2026-02-23T16:51:29.247Z",
-            "last_activity_at": "2026-12-18T08:23:01.596Z",
-            "replies": 2,
-            "views": 260
-          }
-        ]
+        "recently_refreshed_topics": []
       },
       "forum_status": "fresh",
       "forum_error": null
@@ -15879,19 +15878,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-25",
-        "value": 4.522485
+        "date": "2026-12-26",
+        "value": 4.40268
       },
       "returns": {
-        "1D": 3.904955,
-        "1W": 13.66769,
-        "1M": -4.095359
+        "1D": -1.119122,
+        "1W": 1.065106,
+        "1M": -7.136439
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 5.808993
-        },
         {
           "date": "2025-12-27",
           "value": 5.826924
@@ -17346,7 +17341,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 4.522485
+          "value": 4.452509
+        },
+        {
+          "date": "2026-12-26",
+          "value": 4.40268
         }
       ],
       "forum": {
@@ -17361,7 +17360,7 @@
             "created_at": "2026-12-21T13:48:51.819Z",
             "last_activity_at": "2026-12-22T10:24:07.760Z",
             "replies": 3,
-            "views": 50
+            "views": 52
           },
           {
             "id": 26422,
@@ -17370,7 +17369,7 @@
             "created_at": "2026-12-20T12:13:34.068Z",
             "last_activity_at": "2026-12-21T22:38:31.842Z",
             "replies": 3,
-            "views": 54
+            "views": 58
           }
         ],
         "recently_refreshed_topics": [
@@ -17380,8 +17379,8 @@
             "url": "https://gov.uniswap.org/t/uniswap-foundation-summary-fy-2025-financials/26068",
             "created_at": "2026-03-31T20:28:49.806Z",
             "last_activity_at": "2026-12-23T08:17:39.510Z",
-            "replies": 2,
-            "views": 1566
+            "replies": 3,
+            "views": 1571
           },
           {
             "id": 25881,
@@ -17390,7 +17389,7 @@
             "created_at": "2025-11-10T20:55:24.623Z",
             "last_activity_at": "2026-12-23T08:16:47.646Z",
             "replies": 48,
-            "views": 27336
+            "views": 27419
           },
           {
             "id": 26208,
@@ -17399,7 +17398,7 @@
             "created_at": "2026-07-23T12:15:43.364Z",
             "last_activity_at": "2026-12-22T17:48:14.677Z",
             "replies": 17,
-            "views": 1052
+            "views": 1056
           }
         ]
       },
@@ -17418,19 +17417,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-25",
-        "value": 0.221828
+        "date": "2026-12-26",
+        "value": 0.218448
       },
       "returns": {
-        "1D": 3.282459,
-        "1W": 9.054083,
-        "1M": -2.89654
+        "1D": -0.29394,
+        "1W": 1.848631,
+        "1M": -6.107274
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 0.542084
-        },
         {
           "date": "2025-12-27",
           "value": 0.561601
@@ -18885,7 +18880,11 @@
         },
         {
           "date": "2026-12-25",
-          "value": 0.221828
+          "value": 0.219092
+        },
+        {
+          "date": "2026-12-26",
+          "value": 0.218448
         }
       ],
       "forum": {
@@ -18894,13 +18893,22 @@
         "recent_days": 7,
         "new_topics": [
           {
+            "id": 12340,
+            "title": "[Security Disclosure] Launchnodes Precautionary Exits",
+            "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+            "created_at": "2026-12-25T14:47:54.625Z",
+            "last_activity_at": "2026-12-26T04:07:10.610Z",
+            "replies": 3,
+            "views": 345
+          },
+          {
             "id": 12332,
             "title": "Seeking IDVTC (Obol) Partners",
             "url": "https://research.lido.fi/t/seeking-idvtc-obol-partners/12332",
             "created_at": "2026-12-21T16:58:49.873Z",
             "last_activity_at": "2026-12-21T16:58:49.936Z",
             "replies": 0,
-            "views": 32
+            "views": 36
           },
           {
             "id": 12326,
@@ -18909,45 +18917,36 @@
             "created_at": "2026-12-19T15:43:03.697Z",
             "last_activity_at": "2026-12-21T19:47:17.199Z",
             "replies": 2,
-            "views": 87
-          },
-          {
-            "id": 12323,
-            "title": "Request for DAO consideration: compensation for 2,038.29 ETH received by the EL Rewards Vault during a whitehat rescue of a compromised validator withdrawal",
-            "url": "https://research.lido.fi/t/request-for-dao-consideration-compensation-for-2-038-29-eth-received-by-the-el-rewards-vault-during-a-whitehat-rescue-of-a-compromised-validator-withdrawal/12323",
-            "created_at": "2026-12-18T16:31:11.460Z",
-            "last_activity_at": "2026-12-22T12:18:16.031Z",
-            "replies": 6,
-            "views": 667
+            "views": 94
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 12304,
-            "title": "LEGO Grant Proposal: tz-eth-signer, an Arm TrustZone / OP-TEE + eMMC RPMB Ethereum validator signer",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-tz-eth-signer-an-arm-trustzone-op-tee-emmc-rpmb-ethereum-validator-signer/12304",
-            "created_at": "2026-12-14T03:18:09.461Z",
-            "last_activity_at": "2026-12-25T06:52:31.800Z",
-            "replies": 11,
-            "views": 153
+            "id": 11980,
+            "title": "Reconfigure BSC governance forwarding after Wormhole auto delivery shutdown",
+            "url": "https://research.lido.fi/t/reconfigure-bsc-governance-forwarding-after-wormhole-auto-delivery-shutdown/11980",
+            "created_at": "2026-10-05T14:24:47.872Z",
+            "last_activity_at": "2026-12-25T17:38:24.252Z",
+            "replies": 12,
+            "views": 472
           },
           {
-            "id": 11959,
-            "title": "LEGO Grant Proposal: trace-interop, cross-client trace_* API standardization",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-trace-interop-cross-client-trace-api-standardization/11959",
-            "created_at": "2026-09-29T09:54:26.784Z",
-            "last_activity_at": "2026-12-24T18:42:41.039Z",
-            "replies": 2,
-            "views": 163
+            "id": 8217,
+            "title": "Irina Delegate Thread",
+            "url": "https://research.lido.fi/t/irina-delegate-thread/8217",
+            "created_at": "2024-08-26T00:00:08.148Z",
+            "last_activity_at": "2026-12-25T17:05:36.437Z",
+            "replies": 22,
+            "views": 1294
           },
           {
-            "id": 12306,
-            "title": "Sandgrain retroactive grant — Lido Lend vault-health & withdrawal-freeze public monitor (already live)",
-            "url": "https://research.lido.fi/t/sandgrain-retroactive-grant-lido-lend-vault-health-withdrawal-freeze-public-monitor-already-live/12306",
-            "created_at": "2026-12-14T15:01:21.776Z",
-            "last_activity_at": "2026-12-24T14:56:50.554Z",
-            "replies": 8,
-            "views": 115
+            "id": 12010,
+            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
+            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
+            "created_at": "2026-10-09T11:45:22.868Z",
+            "last_activity_at": "2026-12-25T15:56:57.010Z",
+            "replies": 10,
+            "views": 362
           }
         ]
       },
