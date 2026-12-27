@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T07:15:56.825343+00:00",
+  "generated_at": "2026-12-27T07:12:51.749095+00:00",
   "period": {
-    "start": "2025-12-26",
-    "end": "2026-12-26"
+    "start": "2025-12-27",
+    "end": "2026-12-27"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -28,10 +28,6 @@
         "1M": 2.03252
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 4.14
-        },
         {
           "date": "2025-12-29",
           "value": 4.12
@@ -1043,10 +1039,6 @@
         "1M": 2.167421
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 98.019997
-        },
         {
           "date": "2025-12-29",
           "value": 98.040001
@@ -2071,10 +2063,6 @@
       },
       "history": [
         {
-          "date": "2025-12-26",
-          "value": 3.46
-        },
-        {
           "date": "2025-12-29",
           "value": 3.45
         },
@@ -3085,10 +3073,6 @@
         "1M": -2.203857
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 2.86
-        },
         {
           "date": "2025-12-29",
           "value": 2.87
@@ -4144,18 +4128,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-24",
-        "value": 80.93
+        "value": 80.629997
       },
       "returns": {
-        "1D": -0.44286,
-        "1W": -0.711572,
-        "1M": -1.365025
+        "1D": -0.811913,
+        "1W": -1.079628,
+        "1M": -1.730659
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 56.740002
-        },
         {
           "date": "2025-12-29",
           "value": 58.080002
@@ -5154,7 +5134,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 80.93
+          "value": 80.629997
         }
       ]
     },
@@ -5171,18 +5151,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-24",
-        "value": 5.455
+        "value": 5.5125
       },
       "returns": {
-        "1D": 0.813158,
-        "1W": 0.803844,
-        "1M": 1.724942
+        "1D": 1.875809,
+        "1W": 1.866396,
+        "1M": 2.797203
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 5.7665
-        },
         {
           "date": "2025-12-29",
           "value": 5.4905
@@ -6181,7 +6157,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 5.455
+          "value": 5.5125
         }
       ]
     },
@@ -6198,18 +6174,14 @@
       "error": null,
       "latest": {
         "date": "2026-12-24",
-        "value": 3646.699951
+        "value": 3651.5
       },
       "returns": {
-        "1D": 0.776539,
-        "1W": -2.35367,
-        "1M": 2.380753
+        "1D": 0.909189,
+        "1W": -2.22514,
+        "1M": 2.515514
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 4552.700195
-        },
         {
           "date": "2025-12-29",
           "value": 4343.600098
@@ -7208,7 +7180,7 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3646.699951
+          "value": 3651.5
         }
       ]
     },
@@ -7233,10 +7205,6 @@
         "1M": -43.778454
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 13.6
-        },
         {
           "date": "2025-12-29",
           "value": 14.2
@@ -8273,10 +8241,6 @@
       },
       "history": [
         {
-          "date": "2025-12-26",
-          "value": 4.81
-        },
-        {
           "date": "2025-12-29",
           "value": 4.8
         },
@@ -9287,10 +9251,6 @@
         "1M": 3.191744
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 6929.939941
-        },
         {
           "date": "2025-12-29",
           "value": 6905.740234
@@ -10315,10 +10275,6 @@
       },
       "history": [
         {
-          "date": "2025-12-26",
-          "value": 23593.099609
-        },
-        {
           "date": "2025-12-29",
           "value": 23474.349609
         },
@@ -11332,19 +11288,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-26",
-        "value": 48953.488281
+        "date": "2026-12-27",
+        "value": 49485.699219
       },
       "returns": {
-        "1D": -1.810491,
-        "1W": 4.05266,
-        "1M": -19.078069
+        "1D": 0.381468,
+        "1W": 6.635671,
+        "1M": -17.339738
       },
       "history": [
-        {
-          "date": "2025-12-26",
-          "value": 87301.429688
-        },
         {
           "date": "2025-12-27",
           "value": 87802.15625
@@ -12803,7 +12755,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 48953.488281
+          "value": 49297.644531
+        },
+        {
+          "date": "2026-12-27",
+          "value": 49485.699219
         }
       ]
     },
@@ -12819,19 +12775,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-26",
-        "value": 1.560727
+        "date": "2026-12-27",
+        "value": 1.562017
       },
       "returns": {
-        "1D": 1.184736,
-        "1W": 2.438341,
-        "1M": -2.010056
+        "1D": -1.621836,
+        "1W": -9.167208,
+        "1M": -2.885488
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "value": 1.173876
-        },
         {
           "date": "2025-12-28",
           "value": 1.186375
@@ -14286,7 +14238,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 1.560727
+          "value": 1.587768
+        },
+        {
+          "date": "2026-12-27",
+          "value": 1.562017
         }
       ],
       "forum": {
@@ -14301,7 +14257,7 @@
             "created_at": "2026-12-26T07:04:45.049Z",
             "last_activity_at": "2026-12-26T07:04:45.110Z",
             "replies": 0,
-            "views": 1
+            "views": 40
           },
           {
             "id": 2611,
@@ -14310,19 +14266,28 @@
             "created_at": "2026-12-23T13:25:41.202Z",
             "last_activity_at": "2026-12-26T07:02:59.928Z",
             "replies": 1,
-            "views": 29
+            "views": 32
           },
           {
             "id": 2606,
             "title": "RockawayX vaults on Morpho: Extending our vault curation mandate to fixed rate markets",
             "url": "https://forum.morpho.org/t/rockawayx-vaults-on-morpho-extending-our-vault-curation-mandate-to-fixed-rate-markets/2606",
             "created_at": "2026-12-23T09:06:43.435Z",
-            "last_activity_at": "2026-12-26T07:05:37.991Z",
-            "replies": 3,
-            "views": 42
+            "last_activity_at": "2026-12-26T19:30:13.730Z",
+            "replies": 4,
+            "views": 51
           }
         ],
         "recently_refreshed_topics": [
+          {
+            "id": 2301,
+            "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
+            "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
+            "created_at": "2026-06-08T18:52:01.874Z",
+            "last_activity_at": "2026-12-26T19:31:17.616Z",
+            "replies": 81,
+            "views": 2325
+          },
           {
             "id": 1752,
             "title": "Yearn Curation Methodology",
@@ -14330,16 +14295,7 @@
             "created_at": "2025-05-05T12:03:04.000Z",
             "last_activity_at": "2026-12-26T07:04:06.854Z",
             "replies": 2,
-            "views": 686
-          },
-          {
-            "id": 2301,
-            "title": "[RFC] A User-centric DeFi Collateral Transparency Framework - Phase 1",
-            "url": "https://forum.morpho.org/t/rfc-a-user-centric-defi-collateral-transparency-framework-phase-1/2301",
-            "created_at": "2026-06-08T18:52:01.874Z",
-            "last_activity_at": "2026-12-26T07:03:14.872Z",
-            "replies": 80,
-            "views": 2307
+            "views": 689
           },
           {
             "id": 2577,
@@ -14348,7 +14304,7 @@
             "created_at": "2026-12-16T07:44:47.486Z",
             "last_activity_at": "2026-12-26T07:00:48.258Z",
             "replies": 2,
-            "views": 18
+            "views": 20
           }
         ]
       },
@@ -14367,19 +14323,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-26",
-        "value": 0.68368
+        "date": "2026-12-27",
+        "value": 0.717252
       },
       "returns": {
-        "1D": -3.662944,
-        "1W": -5.601136,
-        "1M": -10.302346
+        "1D": 1.733255,
+        "1W": -2.123995,
+        "1M": -2.905451
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "value": 2.892415
-        },
         {
           "date": "2025-12-28",
           "value": 2.912108
@@ -15834,7 +15786,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 0.68368
+          "value": 0.705032
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.717252
         }
       ],
       "forum": {
@@ -15849,7 +15805,7 @@
             "created_at": "2026-12-25T16:18:36.326Z",
             "last_activity_at": "2026-12-25T16:18:36.363Z",
             "replies": 0,
-            "views": 2
+            "views": 5
           },
           {
             "id": 2144,
@@ -15858,7 +15814,7 @@
             "created_at": "2026-12-25T04:17:59.123Z",
             "last_activity_at": "2026-12-25T04:17:59.178Z",
             "replies": 1,
-            "views": 24
+            "views": 29
           }
         ],
         "recently_refreshed_topics": []
@@ -15878,19 +15834,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-26",
-        "value": 4.40268
+        "date": "2026-12-27",
+        "value": 4.582565
       },
       "returns": {
-        "1D": -1.119122,
-        "1W": 1.065106,
-        "1M": -7.136439
+        "1D": 2.433444,
+        "1W": 0.642124,
+        "1M": -1.560658
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "value": 5.826924
-        },
         {
           "date": "2025-12-28",
           "value": 5.963083
@@ -17345,7 +17297,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 4.40268
+          "value": 4.4737
+        },
+        {
+          "date": "2026-12-27",
+          "value": 4.582565
         }
       ],
       "forum": {
@@ -17360,7 +17316,7 @@
             "created_at": "2026-12-21T13:48:51.819Z",
             "last_activity_at": "2026-12-22T10:24:07.760Z",
             "replies": 3,
-            "views": 52
+            "views": 63
           },
           {
             "id": 26422,
@@ -17369,7 +17325,7 @@
             "created_at": "2026-12-20T12:13:34.068Z",
             "last_activity_at": "2026-12-21T22:38:31.842Z",
             "replies": 3,
-            "views": 58
+            "views": 62
           }
         ],
         "recently_refreshed_topics": [
@@ -17380,7 +17336,7 @@
             "created_at": "2026-03-31T20:28:49.806Z",
             "last_activity_at": "2026-12-23T08:17:39.510Z",
             "replies": 3,
-            "views": 1571
+            "views": 1578
           },
           {
             "id": 25881,
@@ -17389,7 +17345,7 @@
             "created_at": "2025-11-10T20:55:24.623Z",
             "last_activity_at": "2026-12-23T08:16:47.646Z",
             "replies": 48,
-            "views": 27419
+            "views": 27532
           },
           {
             "id": 26208,
@@ -17398,7 +17354,7 @@
             "created_at": "2026-07-23T12:15:43.364Z",
             "last_activity_at": "2026-12-22T17:48:14.677Z",
             "replies": 17,
-            "views": 1056
+            "views": 1059
           }
         ]
       },
@@ -17417,19 +17373,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-26",
-        "value": 0.218448
+        "date": "2026-12-27",
+        "value": 0.218045
       },
       "returns": {
-        "1D": -0.29394,
-        "1W": 1.848631,
-        "1M": -6.107274
+        "1D": -0.848525,
+        "1W": -4.278063,
+        "1M": -7.059069
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "value": 0.561601
-        },
         {
           "date": "2025-12-28",
           "value": 0.576479
@@ -18884,7 +18836,11 @@
         },
         {
           "date": "2026-12-26",
-          "value": 0.218448
+          "value": 0.219911
+        },
+        {
+          "date": "2026-12-27",
+          "value": 0.218045
         }
       ],
       "forum": {
@@ -18897,9 +18853,9 @@
             "title": "[Security Disclosure] Launchnodes Precautionary Exits",
             "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
             "created_at": "2026-12-25T14:47:54.625Z",
-            "last_activity_at": "2026-12-26T04:07:10.610Z",
-            "replies": 3,
-            "views": 345
+            "last_activity_at": "2026-12-27T02:32:51.445Z",
+            "replies": 7,
+            "views": 847
           },
           {
             "id": 12332,
@@ -18908,45 +18864,36 @@
             "created_at": "2026-12-21T16:58:49.873Z",
             "last_activity_at": "2026-12-21T16:58:49.936Z",
             "replies": 0,
-            "views": 36
-          },
-          {
-            "id": 12326,
-            "title": "[Sandgrain Proposal] Read-Only Lido Withdrawal Queue & unstETH Inspector ($850 post-delivery)",
-            "url": "https://research.lido.fi/t/sandgrain-proposal-read-only-lido-withdrawal-queue-unsteth-inspector-850-post-delivery/12326",
-            "created_at": "2026-12-19T15:43:03.697Z",
-            "last_activity_at": "2026-12-21T19:47:17.199Z",
-            "replies": 2,
-            "views": 94
+            "views": 38
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 11980,
-            "title": "Reconfigure BSC governance forwarding after Wormhole auto delivery shutdown",
-            "url": "https://research.lido.fi/t/reconfigure-bsc-governance-forwarding-after-wormhole-auto-delivery-shutdown/11980",
-            "created_at": "2026-10-05T14:24:47.872Z",
-            "last_activity_at": "2026-12-25T17:38:24.252Z",
-            "replies": 12,
-            "views": 472
+            "id": 12259,
+            "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
+            "url": "https://research.lido.fi/t/lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-ledger-secure-element/12259",
+            "created_at": "2026-12-03T20:54:40.910Z",
+            "last_activity_at": "2026-12-26T21:20:35.072Z",
+            "replies": 20,
+            "views": 395
           },
           {
-            "id": 8217,
-            "title": "Irina Delegate Thread",
-            "url": "https://research.lido.fi/t/irina-delegate-thread/8217",
-            "created_at": "2024-08-26T00:00:08.148Z",
-            "last_activity_at": "2026-12-25T17:05:36.437Z",
-            "replies": 22,
-            "views": 1294
+            "id": 12251,
+            "title": "LEGO Grant Proposal: DVTEE",
+            "url": "https://research.lido.fi/t/lego-grant-proposal-dvtee/12251",
+            "created_at": "2026-12-01T22:07:36.031Z",
+            "last_activity_at": "2026-12-26T17:52:13.020Z",
+            "replies": 6,
+            "views": 230
           },
           {
-            "id": 12010,
-            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
-            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
-            "created_at": "2026-10-09T11:45:22.868Z",
-            "last_activity_at": "2026-12-25T15:56:57.010Z",
-            "replies": 10,
-            "views": 362
+            "id": 12306,
+            "title": "Sandgrain retroactive grant — Lido Lend vault-health & withdrawal-freeze public monitor (already live)",
+            "url": "https://research.lido.fi/t/sandgrain-retroactive-grant-lido-lend-vault-health-withdrawal-freeze-public-monitor-already-live/12306",
+            "created_at": "2026-12-14T15:01:21.776Z",
+            "last_activity_at": "2026-12-26T11:17:24.881Z",
+            "replies": 9,
+            "views": 135
           }
         ]
       },
