@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T07:12:51.749095+00:00",
+  "generated_at": "2026-12-28T08:05:34.084357+00:00",
   "period": {
-    "start": "2025-12-27",
-    "end": "2026-12-27"
+    "start": "2025-12-28",
+    "end": "2026-12-28"
   },
   "fresh_series": 16,
   "total_series": 16,
@@ -1030,13 +1030,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-24",
-        "value": 106.059998
+        "date": "2026-12-28",
+        "value": 106.401001
       },
       "returns": {
-        "1D": -0.29144,
-        "1W": 0.009425,
-        "1M": 2.167421
+        "1D": 0.321519,
+        "1W": 0.227013,
+        "1M": 2.298816
       },
       "history": [
         {
@@ -2038,6 +2038,10 @@
         {
           "date": "2026-12-24",
           "value": 106.059998
+        },
+        {
+          "date": "2026-12-28",
+          "value": 106.401001
         }
       ]
     },
@@ -4127,13 +4131,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-24",
-        "value": 80.629997
+        "date": "2026-12-28",
+        "value": 81.910004
       },
       "returns": {
-        "1D": -0.811913,
-        "1W": -1.079628,
-        "1M": -1.730659
+        "1D": 1.210928,
+        "1W": -0.03661,
+        "1M": -1.408279
       },
       "history": [
         {
@@ -5134,7 +5138,11 @@
         },
         {
           "date": "2026-12-24",
-          "value": 80.629997
+          "value": 80.93
+        },
+        {
+          "date": "2026-12-28",
+          "value": 81.910004
         }
       ]
     },
@@ -5150,13 +5158,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-24",
-        "value": 5.5125
+        "date": "2026-12-28",
+        "value": 5.4505
       },
       "returns": {
-        "1D": 1.875809,
-        "1W": 1.866396,
-        "1M": 2.797203
+        "1D": -0.082493,
+        "1W": 0.637001,
+        "1M": -1.205365
       },
       "history": [
         {
@@ -6157,7 +6165,11 @@
         },
         {
           "date": "2026-12-24",
-          "value": 5.5125
+          "value": 5.455
+        },
+        {
+          "date": "2026-12-28",
+          "value": 5.4505
         }
       ]
     },
@@ -6173,13 +6185,13 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-24",
-        "value": 3651.5
+        "date": "2026-12-28",
+        "value": 3605.899902
       },
       "returns": {
-        "1D": 0.909189,
-        "1W": -2.22514,
-        "1M": 2.515514
+        "1D": -1.118821,
+        "1W": -0.825105,
+        "1M": -0.925931
       },
       "history": [
         {
@@ -7180,7 +7192,11 @@
         },
         {
           "date": "2026-12-24",
-          "value": 3651.5
+          "value": 3646.699951
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3605.899902
         }
       ]
     },
@@ -11288,19 +11304,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-27",
-        "value": 49485.699219
+        "date": "2026-12-28",
+        "value": 47892.398438
       },
       "returns": {
-        "1D": 0.381468,
-        "1W": 6.635671,
-        "1M": -17.339738
+        "1D": -2.730853,
+        "1W": 6.464648,
+        "1M": -19.266267
       },
       "history": [
-        {
-          "date": "2025-12-27",
-          "value": 87802.15625
-        },
         {
           "date": "2025-12-28",
           "value": 87835.835938
@@ -12759,7 +12771,11 @@
         },
         {
           "date": "2026-12-27",
-          "value": 49485.699219
+          "value": 49236.988281
+        },
+        {
+          "date": "2026-12-28",
+          "value": 47892.398438
         }
       ]
     },
@@ -12775,19 +12791,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-27",
-        "value": 1.562017
+        "date": "2026-12-28",
+        "value": 1.486379
       },
       "returns": {
-        "1D": -1.621836,
-        "1W": -9.167208,
-        "1M": -2.885488
+        "1D": -5.868484,
+        "1W": -13.227252,
+        "1M": -9.245556
       },
       "history": [
-        {
-          "date": "2025-12-28",
-          "value": 1.186375
-        },
         {
           "date": "2025-12-29",
           "value": 1.172229
@@ -14242,7 +14254,11 @@
         },
         {
           "date": "2026-12-27",
-          "value": 1.562017
+          "value": 1.579045
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.486379
         }
       ],
       "forum": {
@@ -14257,7 +14273,7 @@
             "created_at": "2026-12-26T07:04:45.049Z",
             "last_activity_at": "2026-12-26T07:04:45.110Z",
             "replies": 0,
-            "views": 40
+            "views": 41
           },
           {
             "id": 2611,
@@ -14266,7 +14282,7 @@
             "created_at": "2026-12-23T13:25:41.202Z",
             "last_activity_at": "2026-12-26T07:02:59.928Z",
             "replies": 1,
-            "views": 32
+            "views": 33
           },
           {
             "id": 2606,
@@ -14275,7 +14291,7 @@
             "created_at": "2026-12-23T09:06:43.435Z",
             "last_activity_at": "2026-12-26T19:30:13.730Z",
             "replies": 4,
-            "views": 51
+            "views": 61
           }
         ],
         "recently_refreshed_topics": [
@@ -14286,7 +14302,7 @@
             "created_at": "2026-06-08T18:52:01.874Z",
             "last_activity_at": "2026-12-26T19:31:17.616Z",
             "replies": 81,
-            "views": 2325
+            "views": 2344
           },
           {
             "id": 1752,
@@ -14323,19 +14339,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-27",
-        "value": 0.717252
+        "date": "2026-12-28",
+        "value": 0.678432
       },
       "returns": {
-        "1D": 1.733255,
-        "1W": -2.123995,
-        "1M": -2.905451
+        "1D": -3.236931,
+        "1W": -1.62976,
+        "1M": -7.966417
       },
       "history": [
-        {
-          "date": "2025-12-28",
-          "value": 2.912108
-        },
         {
           "date": "2025-12-29",
           "value": 2.890796
@@ -15790,7 +15802,11 @@
         },
         {
           "date": "2026-12-27",
-          "value": 0.717252
+          "value": 0.701127
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.678432
         }
       ],
       "forum": {
@@ -15814,7 +15830,7 @@
             "created_at": "2026-12-25T04:17:59.123Z",
             "last_activity_at": "2026-12-25T04:17:59.178Z",
             "replies": 1,
-            "views": 29
+            "views": 38
           }
         ],
         "recently_refreshed_topics": []
@@ -15834,19 +15850,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-27",
-        "value": 4.582565
+        "date": "2026-12-28",
+        "value": 4.390896
       },
       "returns": {
-        "1D": 2.433444,
-        "1W": 0.642124,
-        "1M": -1.560658
+        "1D": -3.362284,
+        "1W": -0.517746,
+        "1M": -8.957557
       },
       "history": [
-        {
-          "date": "2025-12-28",
-          "value": 5.963083
-        },
         {
           "date": "2025-12-29",
           "value": 6.215791
@@ -17301,7 +17313,11 @@
         },
         {
           "date": "2026-12-27",
-          "value": 4.582565
+          "value": 4.543667
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.390896
         }
       ],
       "forum": {
@@ -17316,16 +17332,7 @@
             "created_at": "2026-12-21T13:48:51.819Z",
             "last_activity_at": "2026-12-22T10:24:07.760Z",
             "replies": 3,
-            "views": 63
-          },
-          {
-            "id": 26422,
-            "title": "Bringing Uniswap into Academic Literature: Seeking Contributors for Brief Interviews",
-            "url": "https://gov.uniswap.org/t/bringing-uniswap-into-academic-literature-seeking-contributors-for-brief-interviews/26422",
-            "created_at": "2026-12-20T12:13:34.068Z",
-            "last_activity_at": "2026-12-21T22:38:31.842Z",
-            "replies": 3,
-            "views": 62
+            "views": 67
           }
         ],
         "recently_refreshed_topics": [
@@ -17336,7 +17343,7 @@
             "created_at": "2026-03-31T20:28:49.806Z",
             "last_activity_at": "2026-12-23T08:17:39.510Z",
             "replies": 3,
-            "views": 1578
+            "views": 1586
           },
           {
             "id": 25881,
@@ -17345,7 +17352,7 @@
             "created_at": "2025-11-10T20:55:24.623Z",
             "last_activity_at": "2026-12-23T08:16:47.646Z",
             "replies": 48,
-            "views": 27532
+            "views": 27615
           },
           {
             "id": 26208,
@@ -17354,7 +17361,7 @@
             "created_at": "2026-07-23T12:15:43.364Z",
             "last_activity_at": "2026-12-22T17:48:14.677Z",
             "replies": 17,
-            "views": 1059
+            "views": 1062
           }
         ]
       },
@@ -17373,19 +17380,15 @@
       "status": "fresh",
       "error": null,
       "latest": {
-        "date": "2026-12-27",
-        "value": 0.218045
+        "date": "2026-12-28",
+        "value": 0.2109
       },
       "returns": {
-        "1D": -0.848525,
-        "1W": -4.278063,
-        "1M": -7.059069
+        "1D": -3.017093,
+        "1W": -2.081408,
+        "1M": -11.110924
       },
       "history": [
-        {
-          "date": "2025-12-28",
-          "value": 0.576479
-        },
         {
           "date": "2025-12-29",
           "value": 0.589577
@@ -18840,7 +18843,11 @@
         },
         {
           "date": "2026-12-27",
-          "value": 0.218045
+          "value": 0.217461
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.2109
         }
       ],
       "forum": {
@@ -18853,9 +18860,9 @@
             "title": "[Security Disclosure] Launchnodes Precautionary Exits",
             "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
             "created_at": "2026-12-25T14:47:54.625Z",
-            "last_activity_at": "2026-12-27T02:32:51.445Z",
-            "replies": 7,
-            "views": 847
+            "last_activity_at": "2026-12-27T15:05:13.402Z",
+            "replies": 8,
+            "views": 1090
           },
           {
             "id": 12332,
@@ -18864,36 +18871,36 @@
             "created_at": "2026-12-21T16:58:49.873Z",
             "last_activity_at": "2026-12-21T16:58:49.936Z",
             "replies": 0,
-            "views": 38
+            "views": 39
           }
         ],
         "recently_refreshed_topics": [
           {
-            "id": 12259,
-            "title": "LEGO Grant Proposal: ledger-validator-signer, a validator signer inside a Ledger secure element",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-ledger-validator-signer-a-validator-signer-inside-a-ledger-secure-element/12259",
-            "created_at": "2026-12-03T20:54:40.910Z",
-            "last_activity_at": "2026-12-26T21:20:35.072Z",
-            "replies": 20,
-            "views": 395
+            "id": 11987,
+            "title": "Unveiling Lido Lend: Security-First Lending",
+            "url": "https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987",
+            "created_at": "2026-10-07T15:02:17.910Z",
+            "last_activity_at": "2026-12-28T02:05:38.471Z",
+            "replies": 53,
+            "views": 4728
           },
           {
-            "id": 12251,
-            "title": "LEGO Grant Proposal: DVTEE",
-            "url": "https://research.lido.fi/t/lego-grant-proposal-dvtee/12251",
-            "created_at": "2026-12-01T22:07:36.031Z",
-            "last_activity_at": "2026-12-26T17:52:13.020Z",
-            "replies": 6,
-            "views": 230
+            "id": 12010,
+            "title": "[Pre-Proposal] Establishing a Post-Quantum Readiness Working Group for Lido Validator Infrastructure",
+            "url": "https://research.lido.fi/t/pre-proposal-establishing-a-post-quantum-readiness-working-group-for-lido-validator-infrastructure/12010",
+            "created_at": "2026-10-09T11:45:22.868Z",
+            "last_activity_at": "2026-12-27T17:45:37.938Z",
+            "replies": 12,
+            "views": 394
           },
           {
-            "id": 12306,
-            "title": "Sandgrain retroactive grant — Lido Lend vault-health & withdrawal-freeze public monitor (already live)",
-            "url": "https://research.lido.fi/t/sandgrain-retroactive-grant-lido-lend-vault-health-withdrawal-freeze-public-monitor-already-live/12306",
-            "created_at": "2026-12-14T15:01:21.776Z",
-            "last_activity_at": "2026-12-26T11:17:24.881Z",
-            "replies": 9,
-            "views": 135
+            "id": 12238,
+            "title": "Active Treasury Management Mandate",
+            "url": "https://research.lido.fi/t/active-treasury-management-mandate/12238",
+            "created_at": "2026-11-30T18:39:55.164Z",
+            "last_activity_at": "2026-12-27T17:45:02.809Z",
+            "replies": 8,
+            "views": 464
           }
         ]
       },
